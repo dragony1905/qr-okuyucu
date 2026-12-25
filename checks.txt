@@ -1,0 +1,11 @@
+GECTI  link alanina yazma (example.com/qr-test)
+GECTI  galeriye kaydet
+GECTI  resimden okunan link (example.com)
+GECTI  link acma dugmesi var (otomatik acilmadi)
+GECTI  metin alanina yazma (Merhaba dunya)
+GECTI  wifi ad alanina yazma (EvAgi)
+GECTI  gecmiste wifi (EvAgi)
+GECTI  gecmis aramasi (Merhaba)
+GECTI  wifi sonuc ekrani (EvAgi)
+GECTI  izinsiz baslangic ekrani
+GECTI  turkce sekmeler (Oluştur)

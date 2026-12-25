@@ -1,0 +1,23 @@
+tap 'Create' -> 540 2200
+tap 'Link' -> 399 369
+tap 'id:cr_url' -> 540 767
+tap 'id:cr_save' -> 290 1602
+media id: 1000000020
+tap 'Create' -> 176 211
+tap 'Text' -> 162 369
+tap 'id:cr_text' -> 540 867
+tap 'id:cr_add_history' -> 790 1606
+tap 'Wi-Fi' -> 644 369
+tap 'id:cr_wifi_ssid' -> 540 767
+tap 'id:cr_wifi_pass' -> 540 1213
+tap 'id:cr_add_history' -> 790 1123
+tap 'History' -> 872 2200
+tap 'id:hs_search' -> 414 367
+tap 'id:hs_search' -> 414 367
+tap 'EvAgi' -> 558 732
+tap 'Scan' -> 208 2200
+tap 'id:sc_start' -> 539 1528
+tap 'Tara' -> 134 211
+tap 'Oluştur' -> 540 2200
+tap 'Geçmiş' -> 872 2200
+tap 'EvAgi' -> 558 732
