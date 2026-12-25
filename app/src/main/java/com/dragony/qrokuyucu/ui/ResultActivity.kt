@@ -391,7 +391,9 @@ class ResultActivity : ThemedActivity() {
         iv.setImageResource(icon)
         iv.imageTintList = ColorStateList.valueOf(color)
         iv.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
-        row.addView(iv, LinearLayout.LayoutParams(dp(18), dp(18)).apply { topMargin = dp(1) })
+        val ivLp = LinearLayout.LayoutParams(dp(18), dp(18))
+        ivLp.setMargins(0, dp(1), 0, 0)
+        row.addView(iv, ivLp)
         val tv = TextView(this)
         tv.text = text
         tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
