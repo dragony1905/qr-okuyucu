@@ -55,12 +55,28 @@ shot() { sleep 1; adb exec-out screencap -p > $OUT/$1.png; }
 clear_field() { adb shell input keyevent KEYCODE_MOVE_END; for i in $(seq 1 26); do adb shell input keyevent 67; done; }
 
 
-# Bulana kadar aşağı kaydırıp dokunur (en çok 6 kez)
+# Klavye açıksa geri tuşuyla kapatır
+hide_kb() {
+  if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; fi
+}
+
+# Öğe ekranın güvenli bölgesine (alttaki menünün üstüne) gelene kadar kaydırıp dokunur
 stap() {
-  for i in 1 2 3 4 5 6; do
+  hide_kb
+  for i in 1 2 3 4 5 6 7 8; do
     dump
-    if grep -q "resource-id=\"$P:id/${1#id:}\"" $OUT/ui.xml; then tap "$1"; return; fi
-    adb shell input swipe 540 1500 540 700 400; sleep 1
+    local y
+    y=$(python3 - "$1" <<'PY2'
+import re,sys
+t=open('smoke-out/ui.xml',encoding='utf-8').read()
+q=sys.argv[1][3:]
+m=re.search(r'<node [^>]*resource-id="com.dragony.qrokuyucu:id/'+re.escape(q)+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+print((int(m.group(2))+int(m.group(4)))//2 if m else -1)
+PY2
+)
+    if [ "$y" -gt 320 ] && [ "$y" -lt 1850 ]; then tap "$1"; return; fi
+    if [ "$y" -ge 0 ] && [ "$y" -le 320 ]; then adb shell input swipe 540 900 540 1500 400; else adb shell input swipe 540 1600 540 900 400; fi
+    sleep 1
   done
   echo "stap '$1' -> YOK" | tee -a $OUT/steps.txt
 }
@@ -77,7 +93,7 @@ shot 01-scan-camera
 tap "Create"; shot 02-create
 tap "Link"; tap "id:cr_url"; adb shell input text "https://example.com/qr-test"; sleep 2
 check "link alanina yazma" "example.com/qr-test"
-adb shell input keyevent 111; sleep 1; shot 03-create-link
+hide_kb; sleep 1; shot 03-create-link
 stap "id:cr_save"; sleep 3; shot 04-saved
 MID=$(media_id); echo "media id: ${MID:-YOK}" | tee -a $OUT/steps.txt
 if [ -n "$MID" ]; then echo "GECTI  galeriye kaydet" | tee -a $OUT/checks.txt; else echo "KALDI  galeriye kaydet" | tee -a $OUT/checks.txt; fi
@@ -95,20 +111,20 @@ fi
 # 3) Metin ve Wi-Fi oluştur, geçmişe ekle
 tap "Create"; for i in 1 2 3; do adb shell input swipe 540 700 540 1700 300; done; tap "Text"; tap "id:cr_text"; adb shell input text "Merhaba%sdunya"; sleep 2
 check "metin alanina yazma" "Merhaba dunya"
-adb shell input keyevent 111; stap "id:cr_add_history"
+hide_kb; stap "id:cr_add_history"
 for i in 1 2 3; do adb shell input swipe 540 700 540 1700 300; done; tap "Wi-Fi"; tap "id:cr_wifi_ssid"; adb shell input text "EvAgi"; sleep 1
 check "wifi ad alanina yazma" "EvAgi"
-adb shell input keyevent 111; sleep 1; tap "id:cr_wifi_pass"; adb shell input text "sifre12345"; sleep 2
-adb shell input keyevent 111; shot 06-create-wifi
+hide_kb; sleep 1; tap "id:cr_wifi_pass"; adb shell input text "sifre12345"; sleep 2
+hide_kb; shot 06-create-wifi
 stap "id:cr_add_history"
 
 # 4) Geçmiş: liste, arama, kayda dokunma
-tap "History"; sleep 2; shot 07-history
+hide_kb; tap "History"; sleep 2; shot 07-history
 check "gecmiste wifi" "EvAgi"
 tap "id:hs_search"; adb shell input text "Merhaba"; sleep 2
 check "gecmis aramasi" "Merhaba"
 shot 08-history-search
-adb shell input keyevent 111; tap "id:hs_search"; clear_field; adb shell input keyevent 111; sleep 1
+hide_kb; tap "id:hs_search"; clear_field; hide_kb; sleep 1
 tap "EvAgi"; sleep 3; shot 09-result-wifi
 check "wifi sonuc ekrani" "EvAgi"
 adb shell input swipe 540 1700 540 600 300; shot 09b-result-wifi-scrolled
