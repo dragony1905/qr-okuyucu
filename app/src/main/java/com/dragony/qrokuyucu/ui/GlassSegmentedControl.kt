@@ -113,7 +113,8 @@ class GlassSegmentedControl @JvmOverloads constructor(
         thumbPaint.color = if (night) {
             ColorUtils.compositeColors(
                 ColorUtils.setAlphaComponent(onSurface, 0x2E),
-                ColorUtils.setAlphaComponent(fillStrong, 0xFF),
+                // Yarı saydam cam rengini koyu bir zemin üstünde opak yap (alfa'yı 0xFF yapmak beyaz veriyordu)
+                ColorUtils.compositeColors(fillStrong, 0xFF26242E.toInt()),
             )
         } else {
             Color.WHITE

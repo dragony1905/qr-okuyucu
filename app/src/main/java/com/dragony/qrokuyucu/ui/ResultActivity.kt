@@ -283,9 +283,13 @@ class ResultActivity : ThemedActivity() {
         check.imageTintList = ColorStateList.valueOf(Color.WHITE)
 
         findViewById<TextView>(R.id.rs_kind).setText(Kinds.label(content.kind))
-        val relative = DateUtils.getRelativeTimeSpanString(
-            entry.time, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS,
-        ).toString()
+        val relative = if (System.currentTimeMillis() - entry.time < DateUtils.MINUTE_IN_MILLIS) {
+            getString(R.string.rs_just_now)
+        } else {
+            DateUtils.getRelativeTimeSpanString(
+                entry.time, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS,
+            ).toString()
+        }
         val parts = listOf(Kinds.formatName(entry.format), relative, sourceLabel()).filter { it.isNotBlank() }
         findViewById<TextView>(R.id.rs_meta).text = parts.joinToString("  ·  ")
 

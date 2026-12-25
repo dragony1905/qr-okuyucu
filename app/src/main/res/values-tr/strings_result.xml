@@ -65,4 +65,5 @@
     <string name="rs_copy_raw">Ham metni kopyala</string>
     <string name="rs_delete_title">Bu kayıt silinsin mi?</string>
     <string name="rs_delete_message">Geçmişten kalıcı olarak silinir.</string>
+    <string name="rs_just_now">Az önce</string>
 </resources>

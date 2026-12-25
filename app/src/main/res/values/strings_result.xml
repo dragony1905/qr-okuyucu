@@ -88,4 +88,5 @@
     <string name="rs_copy_raw">Copy raw text</string>
     <string name="rs_delete_title">Delete this item?</string>
     <string name="rs_delete_message">It will be removed from your history for good.</string>
+    <string name="rs_just_now">Just now</string>
 </resources>
