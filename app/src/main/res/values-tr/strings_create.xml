@@ -53,7 +53,7 @@
     <string name="cr_ean_check_added">kontrol hanesi %1$s eklendi</string>
 
     <!-- Wi-Fi güvenliği -->
-    <string name="cr_sec_wpa">WPA/WPA2/3</string>
+    <string name="cr_sec_wpa">WPA</string>
     <string name="cr_sec_wep">WEP</string>
     <string name="cr_sec_none">Şifresiz</string>
 

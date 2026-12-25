@@ -53,7 +53,7 @@
     <string name="cr_ean_check_added">check digit %1$s added</string>
 
     <!-- Wi-Fi security -->
-    <string name="cr_sec_wpa">WPA/WPA2/3</string>
+    <string name="cr_sec_wpa">WPA</string>
     <string name="cr_sec_wep">WEP</string>
     <string name="cr_sec_none">None</string>
 

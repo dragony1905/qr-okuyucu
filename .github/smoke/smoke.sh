@@ -55,6 +55,16 @@ shot() { sleep 1; adb exec-out screencap -p > $OUT/$1.png; }
 clear_field() { adb shell input keyevent KEYCODE_MOVE_END; for i in $(seq 1 26); do adb shell input keyevent 67; done; }
 
 
+# Bulana kadar aşağı kaydırıp dokunur (en çok 6 kez)
+stap() {
+  for i in 1 2 3 4 5 6; do
+    dump
+    if grep -q "resource-id=\"$P:id/${1#id:}\"" $OUT/ui.xml; then tap "$1"; return; fi
+    adb shell input swipe 540 1500 540 700 400; sleep 1
+  done
+  echo "stap '$1' -> YOK" | tee -a $OUT/steps.txt
+}
+
 media_id() {
   adb shell content query --uri content://media/external/images/media --projection _id:_display_name 2>/dev/null \
     | grep -i "QR" | sed -n 's/.*_id=\([0-9]*\).*/\1/p' | sort -n | tail -1
@@ -68,7 +78,7 @@ tap "Create"; shot 02-create
 tap "Link"; tap "id:cr_url"; adb shell input text "https://example.com/qr-test"; sleep 2
 check "link alanina yazma" "example.com/qr-test"
 adb shell input keyevent 111; sleep 1; shot 03-create-link
-tap "id:cr_save"; sleep 3; shot 04-saved
+stap "id:cr_save"; sleep 3; shot 04-saved
 MID=$(media_id); echo "media id: ${MID:-YOK}" | tee -a $OUT/steps.txt
 if [ -n "$MID" ]; then echo "GECTI  galeriye kaydet" | tee -a $OUT/checks.txt; else echo "KALDI  galeriye kaydet" | tee -a $OUT/checks.txt; fi
 
@@ -83,14 +93,14 @@ if [ -n "$MID" ]; then
 fi
 
 # 3) Metin ve Wi-Fi oluştur, geçmişe ekle
-tap "Create"; tap "Text"; tap "id:cr_text"; adb shell input text "Merhaba%sdunya"; sleep 2
+tap "Create"; for i in 1 2 3; do adb shell input swipe 540 700 540 1700 300; done; tap "Text"; tap "id:cr_text"; adb shell input text "Merhaba%sdunya"; sleep 2
 check "metin alanina yazma" "Merhaba dunya"
-adb shell input keyevent 111; tap "id:cr_add_history"
-tap "Wi-Fi"; tap "id:cr_wifi_ssid"; adb shell input text "EvAgi"; sleep 1
+adb shell input keyevent 111; stap "id:cr_add_history"
+for i in 1 2 3; do adb shell input swipe 540 700 540 1700 300; done; tap "Wi-Fi"; tap "id:cr_wifi_ssid"; adb shell input text "EvAgi"; sleep 1
 check "wifi ad alanina yazma" "EvAgi"
-tap "id:cr_wifi_pass"; adb shell input text "sifre12345"; sleep 2
+adb shell input keyevent 111; sleep 1; tap "id:cr_wifi_pass"; adb shell input text "sifre12345"; sleep 2
 adb shell input keyevent 111; shot 06-create-wifi
-tap "id:cr_add_history"
+stap "id:cr_add_history"
 
 # 4) Geçmiş: liste, arama, kayda dokunma
 tap "History"; sleep 2; shot 07-history

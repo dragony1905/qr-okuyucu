@@ -19,7 +19,7 @@
         android:textColorHint="?attr/textMuted"
         android:hint="@string/cr_h_ssid"
         android:imeOptions="actionNext"
-        android:inputType="text|textNoSuggestions" />
+        android:inputType="textNoSuggestions|textVisiblePassword" />
 
     <TextView
         style="@style/cr_Label"
