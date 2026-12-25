@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qk_text">Text</string>
+    <string name="qk_url">Link</string>
+    <string name="qk_wifi">Wi-Fi</string>
+    <string name="qk_contact">Contact</string>
+    <string name="qk_phone">Phone</string>
+    <string name="qk_email">Email</string>
+    <string name="qk_sms">SMS</string>
+    <string name="qk_geo">Location</string>
+    <string name="qk_event">Event</string>
+    <string name="qk_product">Product</string>
+    <string name="qk_barcode">Barcode</string>
+
+    <string name="qf_text">Text</string>
+    <string name="qf_url">Address</string>
+    <string name="qf_ssid">Network name</string>
+    <string name="qf_security">Security</string>
+    <string name="qf_password">Password</string>
+    <string name="qf_hidden">Hidden network</string>
+    <string name="qf_name">Name</string>
+    <string name="qf_phone">Phone</string>
+    <string name="qf_email">Email</string>
+    <string name="qf_org">Company</string>
+    <string name="qf_job">Job title</string>
+    <string name="qf_address">Address</string>
+    <string name="qf_note">Note</string>
+    <string name="qf_message">Message</string>
+    <string name="qf_subject">Subject</string>
+    <string name="qf_lat">Latitude</string>
+    <string name="qf_lng">Longitude</string>
+    <string name="qf_place">Place</string>
+    <string name="qf_summary">Title</string>
+    <string name="qf_start">Starts</string>
+    <string name="qf_end">Ends</string>
+    <string name="qf_code">Code</string>
+
+    <string name="tab_scan">Scan</string>
+    <string name="tab_create">Create</string>
+    <string name="tab_history">History</string>
+    <string name="tab_scan_title">Scan</string>
+    <string name="tab_create_title">Create</string>
+    <string name="tab_history_title">History</string>
+    <string name="q_copied">Copied</string>
+    <string name="q_not_found">No QR code or barcode found in this image</string>
+    <string name="q_image_error">Couldn\'t open this image</string>
+    <string name="share_target_label">Scan with QR Scanner</string>
+</resources>

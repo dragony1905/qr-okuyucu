@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Create tab (CreateFragment) styles. -->
+<resources>
+
+    <!-- Small muted label above a field -->
+    <style name="cr_Label">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">?attr/textMuted</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Glass text field (background is set in code) -->
+    <style name="cr_Field">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:gravity">center_vertical|start</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+
+    <!-- Multi-line glass text field -->
+    <style name="cr_FieldMulti" parent="cr_Field">
+        <item name="android:minHeight">104dp</item>
+        <item name="android:gravity">top|start</item>
+        <item name="android:maxLines">8</item>
+        <item name="android:minLines">3</item>
+    </style>
+
+    <!-- Small muted helper text under fields -->
+    <style name="cr_Hint">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">?attr/textMuted</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- Card section title (inside the options card) -->
+    <style name="cr_CardTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+</resources>

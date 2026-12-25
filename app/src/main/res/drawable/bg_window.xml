@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft window gradient; GlassBackgroundView paints drifting blobs on top of it.
+     The plain black / white surfaces replace the window background with a solid color. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:centerColor="?attr/bgMid"
+        android:endColor="?attr/bgBottom"
+        android:startColor="?attr/bgTop" />
+</shape>

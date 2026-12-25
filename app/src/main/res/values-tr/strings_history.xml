@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Geçmiş sekmesi (Agent D) -->
+<resources>
+    <string name="hs_search_hint">Geçmişte ara</string>
+    <string name="hs_filter_all">Tümü</string>
+    <string name="hs_filter_scanned">Taranan</string>
+    <string name="hs_filter_created">Oluşturulan</string>
+    <string name="hs_filter_favorites">Favoriler</string>
+
+    <string name="hs_clear">Temizle</string>
+    <string name="hs_clear_title">Geçmişi temizle</string>
+    <string name="hs_clear_keep_favs">Favoriler hariç temizle</string>
+    <string name="hs_clear_all">Hepsini sil</string>
+    <string name="hs_clear_keep_confirm_title">Favoriler hariç temizlensin mi?</string>
+    <string name="hs_clear_keep_confirm_msg">Yıldızlı kayıtlar kalır, diğerleri silinir. Bu işlem geri alınamaz.</string>
+    <string name="hs_clear_all_confirm_title">Tüm geçmiş silinsin mi?</string>
+    <string name="hs_clear_all_confirm_msg">Favoriler dahil bütün kayıtlar kalıcı olarak silinir. Bu işlem geri alınamaz.</string>
+    <string name="hs_clear_confirm">Temizle</string>
+    <string name="hs_delete_all_confirm">Hepsini sil</string>
+
+    <string name="hs_today">Bugün</string>
+    <string name="hs_yesterday">Dün</string>
+
+    <string name="hs_open">Aç</string>
+    <string name="hs_copy">Kopyala</string>
+    <string name="hs_share">Paylaş</string>
+    <string name="hs_rename">Yeniden adlandır</string>
+    <string name="hs_delete">Sil</string>
+    <string name="hs_rename_hint">Ad (boş bırakırsan içerik görünür)</string>
+
+    <string name="hs_deleted">Silindi</string>
+    <string name="hs_undo">Geri al</string>
+
+    <string name="hs_empty_title">Henüz bir şey yok</string>
+    <string name="hs_empty_text">Tara ya da oluştur; burada görünür</string>
+    <string name="hs_empty_action">Taramaya başla</string>
+    <string name="hs_nomatch_title">Sonuç yok</string>
+    <string name="hs_nomatch_text">Başka bir kelimeyle aramayı dene</string>
+    <string name="hs_nofav_title">Henüz favori yok</string>
+    <string name="hs_nofav_text">Bir kaydın yıldızına dokun; burada saklanır</string>
+    <string name="hs_noscan_title">Henüz tarama yok</string>
+    <string name="hs_noscan_text">Kamerayla ya da bir resimden kod tara</string>
+    <string name="hs_nocreate_title">Henüz kod oluşturmadın</string>
+    <string name="hs_nocreate_text">Oluştur sekmesinde kendi QR kodunu yap</string>
+    <string name="hs_nocreate_action">Kod oluştur</string>
+
+    <string name="hs_off_note">Geçmiş kaydı kapalı; yeni taramalar kaydedilmiyor.</string>
+    <string name="hs_off_link">Aç</string>
+
+    <string name="hs_fav_add">Favorilere ekle</string>
+    <string name="hs_fav_remove">Favorilerden çıkar</string>
+    <string name="hs_src_created">Oluşturuldu</string>
+    <string name="hs_src_image">Resimden</string>
+</resources>

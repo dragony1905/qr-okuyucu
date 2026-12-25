@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light palette · violet brand, Liquid Glass -->
+<resources>
+    <color name="brand">#7C3AED</color>
+    <color name="brand_dark">#5B21B6</color>
+    <color name="brand_2">#4F46E5</color>
+    <color name="brand_light">#A78BFA</color>
+    <color name="accent">#F59E0B</color>
+    <color name="on_brand">#FFFFFF</color>
+
+    <!-- Material 3 roles -->
+    <color name="md_primary">#7C3AED</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#EDE9FE</color>
+    <color name="md_on_primary_container">#2E1065</color>
+    <color name="md_secondary">#4F46E5</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#E0E7FF</color>
+    <color name="md_on_secondary_container">#1E1B4B</color>
+    <color name="md_tertiary">#D97706</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#FEF3C7</color>
+    <color name="md_on_tertiary_container">#451A03</color>
+    <color name="md_error">#DC2626</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FEE2E2</color>
+    <color name="md_on_error_container">#450A0A</color>
+    <color name="md_background">#F7F5FF</color>
+    <color name="md_on_background">#17132B</color>
+    <color name="md_surface">#F7F5FF</color>
+    <color name="md_on_surface">#17132B</color>
+    <color name="md_surface_variant">#ECE8F7</color>
+    <color name="md_on_surface_variant">#4A4560</color>
+    <color name="md_outline">#7D7891</color>
+    <color name="md_outline_variant">#D4CEE6</color>
+    <color name="md_inverse_surface">#2C283F</color>
+    <color name="md_inverse_on_surface">#F3F0FF</color>
+    <color name="md_inverse_primary">#C4B5FD</color>
+
+    <!-- Liquid Glass -->
+    <color name="glass_fill">#8CFFFFFF</color>
+    <color name="glass_fill_strong">#C7FFFFFF</color>
+    <color name="glass_stroke">#E6FFFFFF</color>
+    <color name="glass_sheen">#73FFFFFF</color>
+    <color name="glass_tint">#267C3AED</color>
+    <color name="glass_dialog">#F5FBFAFF</color>
+    <color name="glass_pressed">#14000000</color>
+
+    <!-- Window gradient + drifting blobs -->
+    <color name="bg_top">#F3EEFF</color>
+    <color name="bg_mid">#EEF0FF</color>
+    <color name="bg_bottom">#FFF4EA</color>
+    <color name="blob_1">#B3A78BFA</color>
+    <color name="blob_2">#A6818CF8</color>
+    <color name="blob_3">#8CF9A8D4</color>
+    <color name="blob_4">#99FCD34D</color>
+
+    <!-- Status -->
+    <color name="status_paid">#16A34A</color>
+    <color name="status_due">#D97706</color>
+    <color name="status_overdue">#DC2626</color>
+    <color name="status_upcoming">#4F46E5</color>
+    <color name="text_muted">#6B6684</color>
+
+    <!-- Charts -->
+    <color name="chart_track">#1A4C1D95</color>
+    <color name="chart_bar_inactive">#597C3AED</color>
+</resources>

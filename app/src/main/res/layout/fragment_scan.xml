@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tara sekmesi: başlangıç (cam) durumu, canlı kamera + çerçeve, kontroller. Alt ~112dp yüzen menüye ayrılır. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/sc_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false">
+
+    <!-- ============ Canlı kamera ============ -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/sc_preview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <com.dragony.qrokuyucu.ui.ScanOverlayView
+        android:id="@+id/sc_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:id="@+id/sc_live"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="112dp"
+        android:visibility="gone">
+
+        <!-- Çerçevenin altına koddan yerleştirilir (translationY) -->
+        <TextView
+            android:id="@+id/sc_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center"
+            android:maxLines="2"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:text="@string/sc_hint"
+            android:textColor="#FFFFFFFF"
+            android:textSize="14.5sp" />
+
+        <LinearLayout
+            android:id="@+id/sc_controls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/sc_zoom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="4dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/sc_torch"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="28dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/sc_torch_on"
+                    android:focusable="true"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_flash_off"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/sc_gallery_live"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/sc_gallery"
+                    android:focusable="true"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_gallery" />
+
+                <ImageView
+                    android:id="@+id/sc_flip"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginStart="28dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/sc_flip"
+                    android:focusable="true"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_flip_camera"
+                    android:visibility="invisible" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- ============ Başlangıç / izin / hata durumu ============ -->
+    <LinearLayout
+        android:id="@+id/sc_state"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="112dp">
+
+        <FrameLayout
+            android:layout_width="176dp"
+            android:layout_height="176dp"
+            android:clipChildren="false">
+
+            <View
+                android:id="@+id/sc_halo"
+                android:layout_width="148dp"
+                android:layout_height="148dp"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:importantForAccessibility="no" />
+
+            <FrameLayout
+                android:id="@+id/sc_glyph"
+                android:layout_width="148dp"
+                android:layout_height="148dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no">
+
+                <ImageView
+                    android:id="@+id/sc_glyph_frame"
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_scan" />
+
+                <ImageView
+                    android:id="@+id/sc_glyph_icon"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_qr" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/sc_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:fontFamily="@font/inter_bold"
+            android:gravity="center"
+            android:letterSpacing="-0.01"
+            android:text="@string/sc_title"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/sc_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/inter"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:maxWidth="340dp"
+            android:text="@string/sc_message"
+            android:textColor="?attr/textMuted"
+            android:textSize="15.5sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sc_start"
+            style="@style/Qr.PrimaryButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:minWidth="264dp"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:text="@string/sc_start"
+            app:icon="@drawable/ic_camera"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sc_gallery"
+            style="@style/Qr.GlassButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minWidth="264dp"
+            android:minHeight="54dp"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:text="@string/sc_gallery"
+            app:icon="@drawable/ic_gallery"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp" />
+    </LinearLayout>
+
+    <!-- ============ Galeri resmi okunurken ============ -->
+    <LinearLayout
+        android:id="@+id/sc_busy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="10dp"
+        android:visibility="gone">
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            app:indicatorColor="?attr/brandColor"
+            app:indicatorSize="20dp"
+            app:trackColor="@android:color/transparent"
+            app:trackCornerRadius="2dp"
+            app:trackThickness="2.5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/inter_semibold"
+            android:text="@string/sc_reading"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14.5sp" />
+    </LinearLayout>
+</FrameLayout>

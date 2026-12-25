@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Result / detail screen (ResultActivity, LinkSafety, QrImages). -->
+<resources>
+    <!-- View ids for buttons built in code (used by the emulator smoke test) -->
+    <item name="rs_copy" type="id" />
+    <item name="rs_share" type="id" />
+
+    <!-- Small muted header above a card on the result screen -->
+    <style name="rs_SectionHeader">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/textMuted</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <string name="rs_source_scan">From camera</string>
+    <string name="rs_source_image">From image</string>
+    <string name="rs_source_create">Created</string>
+    <string name="rs_favorite">Add to favorites</string>
+    <string name="rs_unfavorite">Remove from favorites</string>
+    <string name="rs_more">More</string>
+    <string name="rs_scanned">Code read</string>
+
+    <!-- Link preview & safety -->
+    <string name="rs_link_preview">Link preview</string>
+    <string name="rs_open_link">Open link</string>
+    <string name="rs_open_risky_title">Open this link?</string>
+    <string name="rs_open_anyway">Open anyway</string>
+    <string name="rs_real_site">You will go to: %s</string>
+    <string name="rs_links_title">Links in the text</string>
+    <string name="rs_safe_https">Encrypted connection (https). Still make sure you know this site.</string>
+    <string name="rs_w_http">Not encrypted (http). Anything you type there could be seen by others.</string>
+    <string name="rs_w_ip">Uses a bare IP address instead of a domain name.</string>
+    <string name="rs_w_punycode">The address uses look-alike characters and may imitate a site you know.</string>
+    <string name="rs_w_subdomains">Very long address with many parts. The real site is the end part: %s</string>
+    <string name="rs_w_userinfo">The address contains “@”, which can hide the real site. The real site is: %s</string>
+    <string name="rs_w_shortener">Shortened link (%s): the real destination stays hidden until it opens.</string>
+    <string name="rs_w_tld">Domain ending often used for spam and scams (.%s).</string>
+    <string name="rs_w_port">Unusual port in the address (:%s).</string>
+    <string name="rs_w_download">This link may download a file (%s). Only install files from sources you trust.</string>
+
+    <!-- Actions -->
+    <string name="rs_copy">Copy</string>
+    <string name="rs_copy_link">Copy link</string>
+    <string name="rs_share">Share</string>
+    <string name="rs_share_link">Share link</string>
+    <string name="rs_show_qr">Show as QR</string>
+    <string name="rs_wifi_connect">Connect</string>
+    <string name="rs_copy_password">Copy password</string>
+    <string name="rs_wifi_pw_copied">Password copied. Pick “%s” in the list and paste it.</string>
+    <string name="rs_wifi_pick">Pick “%s” in the Wi-Fi list.</string>
+    <string name="rs_add_contact">Add to contacts</string>
+    <string name="rs_call">Call</string>
+    <string name="rs_send_email">Write email</string>
+    <string name="rs_send_sms">Send SMS</string>
+    <string name="rs_open_messages">Open in Messages</string>
+    <string name="rs_open_maps">Open in Maps</string>
+    <string name="rs_copy_coords">Copy coordinates</string>
+    <string name="rs_add_calendar">Add to calendar</string>
+    <string name="rs_search_web">Search the web</string>
+
+    <!-- Fields -->
+    <string name="rs_fields_title">Details</string>
+    <string name="rs_copy_value">Copy value</string>
+    <string name="rs_show_password">Show password</string>
+    <string name="rs_hide_password">Hide password</string>
+    <string name="rs_yes">Yes</string>
+    <string name="rs_open_network">Open (no password)</string>
+
+    <!-- Code image -->
+    <string name="rs_code_title">Code</string>
+    <string name="rs_code_desc">Code image</string>
+    <string name="rs_save_gallery">Save to gallery</string>
+    <string name="rs_saved">Saved to gallery</string>
+    <string name="rs_save_failed">Could not save the image</string>
+    <string name="rs_need_permission">Allow storage access and try again</string>
+    <string name="rs_share_failed">Could not share the image</string>
+    <string name="rs_code_failed">This content can\'t be turned into a QR code</string>
+    <string name="rs_tap_to_close">Tap to close</string>
+
+    <!-- More menu -->
+    <string name="rs_rename">Rename</string>
+    <string name="rs_copy_raw">Copy raw text</string>
+    <string name="rs_delete_title">Delete this item?</string>
+    <string name="rs_delete_message">It will be removed from your history for good.</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain surfaces: ThemeOverlay.Qr.Surface.Black / .White. Solid cards, no blobs, no blur. -->
+<resources>
+    <!-- Pure black (OLED) -->
+    <color name="sb_window">#FF000000</color>
+    <color name="sb_surface">#FF000000</color>
+    <color name="sb_on_surface">#FFF5F5F7</color>
+    <color name="sb_surface_variant">#FF1C1C1E</color>
+    <color name="sb_on_surface_variant">#FFAEAEB2</color>
+    <color name="sb_outline">#FF48484A</color>
+    <color name="sb_outline_variant">#FF2C2C2E</color>
+    <color name="sb_container_lowest">#FF000000</color>
+    <color name="sb_container_low">#FF0E0E10</color>
+    <color name="sb_container">#FF141416</color>
+    <color name="sb_container_high">#FF1C1C1E</color>
+    <color name="sb_container_highest">#FF242427</color>
+    <color name="sb_inverse_surface">#FFF2F2F7</color>
+    <color name="sb_inverse_on_surface">#FF1C1C1E</color>
+    <color name="sb_card">#FF0E0E10</color>
+    <color name="sb_card_strong">#FF141417</color>
+    <color name="sb_stroke">#FF1F1F23</color>
+    <color name="sb_field">#FF1C1C1E</color>
+    <color name="sb_dialog">#FF1C1C1E</color>
+    <color name="sb_pressed">#24FFFFFF</color>
+    <color name="sb_text_muted">#FF8E8E93</color>
+    <color name="sb_chart_track">#24FFFFFF</color>
+
+    <!-- Pure white -->
+    <color name="sw_window">#FFFFFFFF</color>
+    <color name="sw_surface">#FFFFFFFF</color>
+    <color name="sw_on_surface">#FF111114</color>
+    <color name="sw_surface_variant">#FFF2F2F7</color>
+    <color name="sw_on_surface_variant">#FF55555B</color>
+    <color name="sw_outline">#FFAEAEB2</color>
+    <color name="sw_outline_variant">#FFD1D1D6</color>
+    <color name="sw_container_lowest">#FFFFFFFF</color>
+    <color name="sw_container_low">#FFF7F7FA</color>
+    <color name="sw_container">#FFF2F2F7</color>
+    <color name="sw_container_high">#FFECECF1</color>
+    <color name="sw_container_highest">#FFE5E5EA</color>
+    <color name="sw_inverse_surface">#FF1C1C1E</color>
+    <color name="sw_inverse_on_surface">#FFF2F2F7</color>
+    <color name="sw_card">#FFF2F2F7</color>
+    <color name="sw_card_strong">#FFF2F2F7</color>
+    <color name="sw_stroke">#FFE5E5EA</color>
+    <color name="sw_field">#FFFFFFFF</color>
+    <color name="sw_dialog">#FFFFFFFF</color>
+    <color name="sw_pressed">#14000000</color>
+    <color name="sw_text_muted">#FF6C6C70</color>
+    <color name="sw_chart_track">#14000000</color>
+
+    <!-- Shared -->
+    <color name="no_blob">#00000000</color>
+    <color name="ripple_on_brand">#33FFFFFF</color>
+</resources>

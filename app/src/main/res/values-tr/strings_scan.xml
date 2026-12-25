@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">Kod tara</string>
+    <string name="sc_message">QR kodlarını ve barkodları kamerayla tara ya da galerideki bir fotoğraftan oku.</string>
+    <string name="sc_start">Kamerayla tara</string>
+    <string name="sc_gallery">Galeriden seç</string>
+    <string name="sc_hint">QR kodu ya da barkodu çerçeveye getir</string>
+
+    <string name="sc_denied_title">Kamera izni gerekiyor</string>
+    <string name="sc_denied_message">Kodları canlı taramak için kameraya izin ver. Galerideki fotoğraflardan okumaya yine de devam edebilirsin.</string>
+    <string name="sc_allow">Kameraya izin ver</string>
+    <string name="sc_settings_message">Kamera izni kapalı. Canlı taramak için uygulama ayarlarından aç. Galeriden fotoğraf seçmek yine çalışır.</string>
+    <string name="sc_open_settings">Ayarları aç</string>
+
+    <string name="sc_no_camera_title">Kamera bulunamadı</string>
+    <string name="sc_no_camera_message">Bu cihazda kamera yok. Kodu okumak için galeriden bir fotoğraf seç.</string>
+
+    <string name="sc_error_title">Kamera açılamadı</string>
+    <string name="sc_error_message">Kamerayı başka bir uygulama kullanıyor olabilir. Onu kapatıp tekrar dene.</string>
+    <string name="sc_retry">Tekrar dene</string>
+
+    <string name="sc_reading">Resim okunuyor…</string>
+    <string name="sc_torch_on">Feneri aç</string>
+    <string name="sc_torch_off">Feneri kapat</string>
+    <string name="sc_flip">Kamerayı değiştir</string>
+    <string name="sc_zoom_desc">Yakınlaştırma %s</string>
+    <string name="sc_found">Kod bulundu</string>
+</resources>

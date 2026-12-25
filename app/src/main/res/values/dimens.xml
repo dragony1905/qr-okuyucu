@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">12dp</dimen>
+    <dimen name="space_l">16dp</dimen>
+    <dimen name="space_xl">20dp</dimen>
+    <dimen name="space_xxl">28dp</dimen>
+
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_radius">28dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_gap">14dp</dimen>
+    <dimen name="field_radius">18dp</dimen>
+    <dimen name="badge_size">46dp</dimen>
+    <dimen name="ring_size">116dp</dimen>
+
+    <!-- Floating glass bottom navigation -->
+    <dimen name="nav_height">72dp</dimen>
+    <dimen name="nav_margin">16dp</dimen>
+    <dimen name="nav_radius">36dp</dimen>
+    <dimen name="fab_gap">14dp</dimen>
+    <!-- Bottom padding for scrolling content so the last item clears the nav pill and the FAB
+         (system navigation bar inset is added on top of this by padForBottomNav()). -->
+    <dimen name="nav_clearance">168dp</dimen>
+
+    <dimen name="text_big_number">40sp</dimen>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Styleables for the settings widgets (agent S). Attribute names are prefixed to avoid clashes. -->
+<resources>
+    <declare-styleable name="GlassSwitch">
+        <!-- Initial state -->
+        <attr name="gs_checked" format="boolean" />
+        <!-- Track color when on (default: ?attr/brandColor) -->
+        <attr name="gs_onColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="GlassSegmentedControl">
+        <!-- A string-array with the segment labels -->
+        <attr name="seg_entries" format="reference" />
+        <attr name="seg_selectedIndex" format="integer" />
+    </declare-styleable>
+</resources>

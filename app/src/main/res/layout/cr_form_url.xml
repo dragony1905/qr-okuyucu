@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cr_form_url"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_url" />
+
+    <EditText
+        android:id="@+id/cr_url"
+        style="@style/cr_Field"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+        android:hint="@string/cr_h_url"
+        android:imeOptions="actionDone"
+        android:inputType="textUri" />
+
+    <TextView
+        style="@style/cr_Hint"
+        android:text="@string/cr_url_hint" />
+</LinearLayout>

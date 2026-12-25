@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="s_title">Settings</string>
+    <string name="s_section_appearance">Appearance</string>
+    <string name="s_section_general">General</string>
+    <string name="s_accent">Color</string>
+    <string name="s_theme_note">Pure black looks sharp and saves battery on OLED screens. Pure white keeps everything clean and bright.</string>
+    <string name="s_lang_system">System</string>
+    <string name="s_download_sub">The newest APK, straight from GitHub</string>
+    <string name="s_switch_on">On</string>
+    <string name="s_switch_off">Off</string>
+
+    <!-- General -->
+    <string name="st_haptics">Haptics</string>
+    <string name="st_haptics_sub">A light buzz when a code is read and on taps</string>
+    <string name="st_beep">Beep sound</string>
+    <string name="st_beep_sub">A short beep when a code is read</string>
+    <string name="st_language_note">“System” uses your phone\'s language.</string>
+
+    <!-- Scanning -->
+    <string name="st_section_scan">Scanning</string>
+    <string name="st_auto_camera">Start camera automatically</string>
+    <string name="st_auto_camera_sub">On the Scan tab, if permission was given</string>
+    <string name="st_auto_copy">Copy automatically</string>
+    <string name="st_auto_copy_sub">What you scan goes to the clipboard</string>
+    <string name="st_link_warnings">Link safety warnings</string>
+    <string name="st_link_warnings_sub">Show safety hints before you open a link</string>
+    <string name="st_camera_permission">Camera permission</string>
+    <string name="st_camera_permission_sub">Change it in the app\'s system settings</string>
+    <string name="st_permission_granted">Allowed</string>
+    <string name="st_permission_denied">Not allowed</string>
+    <string name="st_scan_note">Links are never opened by themselves: you always see the result first. You can also read codes from photos without the camera permission.</string>
+
+    <!-- History -->
+    <string name="st_section_history">History</string>
+    <string name="st_save_history">Save history</string>
+    <string name="st_save_history_sub">Codes you scan and create</string>
+    <string name="st_export_csv">Export history (CSV)</string>
+    <string name="st_export_chooser">Share history</string>
+    <string name="st_export_failed">Couldn\'t export the history</string>
+    <string name="st_clear_history">Clear history</string>
+    <plurals name="st_history_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="st_history_empty">No items</string>
+    <string name="st_history_empty_toast">History is empty</string>
+    <string name="st_clear_sub_fav">%1$s · %2$d starred</string>
+    <string name="st_clear_title">Clear history</string>
+    <string name="st_clear_keep_fav">Keep starred, delete the rest</string>
+    <string name="st_clear_everything">Delete everything, starred too</string>
+    <string name="st_clear_confirm_title">Clear the history?</string>
+    <string name="st_clear_confirm_keep">Starred items stay, everything else is deleted. This can\'t be undone.</string>
+    <string name="st_clear_confirm_all">All items, starred ones too, are deleted. This can\'t be undone.</string>
+    <string name="st_cleared">History cleared</string>
+    <string name="st_history_note">History is kept only on this phone. When saving is off, new codes aren\'t saved; existing items stay.</string>
+
+    <!-- About -->
+    <string name="st_privacy">No account, no ads, no internet permission. Codes are read and created on your phone; the camera is used only while scanning.</string>
+</resources>

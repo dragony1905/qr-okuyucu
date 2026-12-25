@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cr_form_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_text" />
+
+    <EditText
+        android:id="@+id/cr_text"
+        style="@style/cr_FieldMulti"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+        android:hint="@string/cr_h_text"
+        android:imeOptions="actionDone"
+        android:inputType="textMultiLine|textCapSentences"
+        android:maxLength="2000"
+        android:maxLines="10"
+        android:minHeight="128dp"
+        android:minLines="4" />
+
+    <TextView
+        android:id="@+id/cr_text_counter"
+        style="@style/cr_Hint"
+        android:fontFeatureSettings="tnum"
+        android:gravity="end" />
+</LinearLayout>

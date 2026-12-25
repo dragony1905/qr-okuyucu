@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_search">Search</string>
+    <string name="app_clear">Clear</string>
+    <string name="app_no_match">Nothing matches your search</string>
+    <string name="app_copied">Copied: %s</string>
+</resources>

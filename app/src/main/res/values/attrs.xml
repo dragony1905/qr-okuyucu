@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme attributes for the switchable themes (accent x surface). Set in Theme.Qr and in the
+     ThemeOverlay.Qr.* overlays that ThemeManager applies at runtime. Use ?attr/... in XML and
+     attrColor(R.attr....) / MaterialColors.getColor(...) in Kotlin. -->
+<resources>
+    <!-- Glass surfaces -->
+    <attr name="glassFill" format="color" />
+    <attr name="glassFillStrong" format="color" />
+    <attr name="glassStroke" format="color" />
+    <attr name="glassSheen" format="color" />
+    <attr name="glassTint" format="color" />
+    <attr name="glassDialog" format="color" />
+    <attr name="glassPressed" format="color" />
+    <!-- Fill of text fields and unchecked chips -->
+    <attr name="glassField" format="color" />
+
+    <!-- Drifting background blobs and window gradient -->
+    <attr name="blob1" format="color" />
+    <attr name="blob2" format="color" />
+    <attr name="blob3" format="color" />
+    <attr name="blob4" format="color" />
+    <attr name="bgTop" format="color" />
+    <attr name="bgMid" format="color" />
+    <attr name="bgBottom" format="color" />
+    <!-- false on the plain black / plain white surfaces: no blobs, no blur -->
+    <attr name="showGlassBlobs" format="boolean" />
+
+    <!-- Text & brand -->
+    <attr name="textMuted" format="color" />
+    <attr name="brandColor" format="color" />
+    <attr name="brandColor2" format="color" />
+    <attr name="brandColorLight" format="color" />
+    <attr name="onBrand" format="color" />
+
+    <!-- Status -->
+    <attr name="statusPaid" format="color" />
+    <attr name="statusDue" format="color" />
+    <attr name="statusOverdue" format="color" />
+    <attr name="statusUpcoming" format="color" />
+
+    <!-- Charts -->
+    <attr name="chartTrack" format="color" />
+    <attr name="chartBarInactive" format="color" />
+    <!-- Second chart color (subscriptions in the bills / subscriptions split) -->
+    <attr name="chartAccent" format="color" />
+</resources>

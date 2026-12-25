@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alan etiketleri -->
+    <string name="cr_f_text">Metin</string>
+    <string name="cr_f_url">Web adresi</string>
+    <string name="cr_f_ssid">Ağ adı (SSID)</string>
+    <string name="cr_f_password">Şifre</string>
+    <string name="cr_f_security">Güvenlik</string>
+    <string name="cr_f_hidden">Gizli ağ</string>
+    <string name="cr_f_hidden_sub">Ağ, Wi-Fi listelerinde görünmüyorsa aç</string>
+    <string name="cr_f_name">Ad soyad</string>
+    <string name="cr_f_phone">Telefon</string>
+    <string name="cr_f_email">E-posta</string>
+    <string name="cr_f_org">Şirket</string>
+    <string name="cr_f_job">Unvan</string>
+    <string name="cr_f_address">Adres</string>
+    <string name="cr_f_website">Web sitesi</string>
+    <string name="cr_f_note">Not</string>
+    <string name="cr_f_number">Telefon numarası</string>
+    <string name="cr_f_to">E-posta adresi</string>
+    <string name="cr_f_subject">Konu</string>
+    <string name="cr_f_message">Mesaj</string>
+    <string name="cr_f_lat">Enlem</string>
+    <string name="cr_f_lng">Boylam</string>
+    <string name="cr_f_format">Biçim</string>
+    <string name="cr_f_code">İçerik</string>
+
+    <!-- İpuçları -->
+    <string name="cr_h_text">Bir şey yaz…</string>
+    <string name="cr_h_url">https://ornek.com</string>
+    <string name="cr_h_ssid">Ev_Wifi</string>
+    <string name="cr_h_password">Ağ şifresi</string>
+    <string name="cr_h_name">Ayşe Yılmaz</string>
+    <string name="cr_h_phone">+90 555 123 45 67</string>
+    <string name="cr_h_email">ad@ornek.com</string>
+    <string name="cr_h_org">Şirket adı</string>
+    <string name="cr_h_job">ör. Tasarımcı</string>
+    <string name="cr_h_address">Sokak, şehir, ülke</string>
+    <string name="cr_h_note">Eklemek istediğin başka bir şey</string>
+    <string name="cr_h_subject">Ne hakkında?</string>
+    <string name="cr_h_message">Mesajını yaz…</string>
+    <string name="cr_h_lat">41.0082</string>
+    <string name="cr_h_lng">28.9784</string>
+    <string name="cr_h_code128">ABC-12345</string>
+    <string name="cr_h_ean">12 ya da 13 hane</string>
+
+    <!-- Yardım metinleri -->
+    <string name="cr_url_hint">Başına https:// yazmazsan uygulama ekler.</string>
+    <string name="cr_geo_hint">İpucu: Harita uygulamasında bir yere uzun basıp koordinatları kopyalayabilirsin. “41.0082, 28.9784” gibi bir çifti alanlardan birine yapıştırırsan ikisi birden dolar.</string>
+    <string name="cr_code128_hint">Harf, rakam ve sembol kullanılabilir; Türkçe karakterler (ç, ğ, ş, ı…) kullanılamaz.</string>
+    <string name="cr_ean_hint">12 hane yaz, kontrol hanesini uygulama eklesin; ya da 13 hanenin tamamını gir.</string>
+    <string name="cr_counter">%1$d / %2$d</string>
+    <string name="cr_ean_check_added">kontrol hanesi %1$s eklendi</string>
+
+    <!-- Wi-Fi güvenliği -->
+    <string name="cr_sec_wpa">WPA/WPA2/3</string>
+    <string name="cr_sec_wep">WEP</string>
+    <string name="cr_sec_none">Şifresiz</string>
+
+    <!-- Form düğmeleri -->
+    <string name="cr_clear">Temizle</string>
+    <string name="cr_more_fields">Daha fazla alan</string>
+    <string name="cr_fewer_fields">Daha az alan</string>
+    <string name="cr_cd_show_password">Şifreyi göster</string>
+    <string name="cr_cd_hide_password">Şifreyi gizle</string>
+
+    <!-- Önizleme ve seçenekler -->
+    <string name="cr_empty">Yazdıkça kod burada oluşur</string>
+    <string name="cr_cd_preview">Oluşturulan kod</string>
+    <string name="cr_ecc_title">Hata düzeltme</string>
+    <string name="cr_ecc_hint">Seviye yükseldikçe kodun bir kısmı çizilse ya da kapansa bile okunur, ama kod daha sık görünür.</string>
+    <string name="cr_color_title">Kod rengi</string>
+    <string name="cr_color_black">Siyah</string>
+    <string name="cr_color_navy">Lacivert</string>
+    <string name="cr_color_purple">Mor</string>
+    <string name="cr_color_green">Yeşil</string>
+    <string name="cr_color_red">Kırmızı</string>
+    <string name="cr_color_theme">Tema rengi</string>
+
+    <!-- Eylemler -->
+    <string name="cr_share">Paylaş</string>
+    <string name="cr_save">Galeriye kaydet</string>
+    <string name="cr_add_history">Geçmişe ekle</string>
+    <string name="cr_saved_gallery">Galeriye kaydedildi</string>
+    <string name="cr_save_failed">Resim kaydedilemedi</string>
+    <string name="cr_save_permission">Depolama iznini verip tekrar Kaydet\'e dokun</string>
+    <string name="cr_history_added">Geçmişe eklendi</string>
+    <string name="cr_history_off">Geçmiş, Ayarlar\'da kapalı</string>
+
+    <!-- Doğrulama -->
+    <string name="cr_err_required">%1$s gerekli</string>
+    <string name="cr_err_email">Bu bir e-posta adresine benzemiyor</string>
+    <string name="cr_err_url">Bu bir web adresine benzemiyor</string>
+    <string name="cr_err_phone">Bu bir telefon numarasına benzemiyor</string>
+    <string name="cr_err_number">%1$s bir sayı olmalı</string>
+    <string name="cr_err_lat">Enlem -90 ile 90 arasında olmalı</string>
+    <string name="cr_err_lng">Boylam -180 ile 180 arasında olmalı</string>
+    <string name="cr_err_wpa">WPA şifresi en az 8 karakter olmalı</string>
+    <string name="cr_err_contact">En az ad, telefon ya da e-posta gir</string>
+    <string name="cr_err_ean_len">EAN-13 için 12 ya da 13 hane gerekli</string>
+    <string name="cr_err_ean_digits">EAN-13 yalnızca rakam içerebilir</string>
+    <string name="cr_err_ean_check">Kontrol hanesi yanlış: son hane %1$s olmalı</string>
+    <string name="cr_err_code128">Code 128 “%1$s” karakterini içeremez</string>
+    <string name="cr_err_code128_long">Code 128 en fazla 80 karakter alabilir</string>
+    <string name="cr_err_too_long">Tek bir kod için içerik çok uzun. Kısalt ya da daha düşük bir hata düzeltme seviyesi seç.</string>
+    <string name="cr_err_generic">Bu içerikle kod oluşturulamadı</string>
+</resources>

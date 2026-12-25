@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qk_text">Metin</string>
+    <string name="qk_url">Link</string>
+    <string name="qk_wifi">Wi-Fi</string>
+    <string name="qk_contact">Kişi</string>
+    <string name="qk_phone">Telefon</string>
+    <string name="qk_email">E-posta</string>
+    <string name="qk_sms">SMS</string>
+    <string name="qk_geo">Konum</string>
+    <string name="qk_event">Etkinlik</string>
+    <string name="qk_product">Ürün</string>
+    <string name="qk_barcode">Barkod</string>
+
+    <string name="qf_text">Metin</string>
+    <string name="qf_url">Adres</string>
+    <string name="qf_ssid">Ağ adı</string>
+    <string name="qf_security">Güvenlik</string>
+    <string name="qf_password">Şifre</string>
+    <string name="qf_hidden">Gizli ağ</string>
+    <string name="qf_name">Ad</string>
+    <string name="qf_phone">Telefon</string>
+    <string name="qf_email">E-posta</string>
+    <string name="qf_org">Şirket</string>
+    <string name="qf_job">Unvan</string>
+    <string name="qf_address">Adres</string>
+    <string name="qf_note">Not</string>
+    <string name="qf_message">Mesaj</string>
+    <string name="qf_subject">Konu</string>
+    <string name="qf_lat">Enlem</string>
+    <string name="qf_lng">Boylam</string>
+    <string name="qf_place">Yer</string>
+    <string name="qf_summary">Başlık</string>
+    <string name="qf_start">Başlangıç</string>
+    <string name="qf_end">Bitiş</string>
+    <string name="qf_code">Kod</string>
+
+    <string name="tab_scan">Tara</string>
+    <string name="tab_create">Oluştur</string>
+    <string name="tab_history">Geçmiş</string>
+    <string name="tab_scan_title">Tara</string>
+    <string name="tab_create_title">Oluştur</string>
+    <string name="tab_history_title">Geçmiş</string>
+    <string name="q_copied">Kopyalandı</string>
+    <string name="q_not_found">Bu resimde QR kod ya da barkod bulunamadı</string>
+    <string name="q_image_error">Bu resim açılamadı</string>
+    <string name="share_target_label">QR Okuyucu ile oku</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tema seçimi (Türkçe) -->
+<resources>
+    <string name="theme_title">Tema</string>
+    <string name="theme_mode_title">Görünüm</string>
+    <string name="theme_accent_title">Renk</string>
+
+    <string name="theme_mode_system">Sistem</string>
+    <string name="theme_mode_light">Açık</string>
+    <string name="theme_mode_dark">Koyu</string>
+    <string name="theme_mode_black">Düz siyah</string>
+    <string name="theme_mode_white">Düz beyaz</string>
+
+    <string name="theme_accent_violet">Mor</string>
+    <string name="theme_accent_ocean">Okyanus</string>
+    <string name="theme_accent_mint">Nane</string>
+    <string name="theme_accent_sunset">Gün batımı</string>
+    <string name="theme_accent_rose">Gül</string>
+    <string name="theme_accent_graphite">Grafit</string>
+</resources>

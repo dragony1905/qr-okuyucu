@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cr_form_geo"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/cr_Label"
+                android:text="@string/cr_f_lat" />
+
+            <EditText
+                android:id="@+id/cr_geo_lat"
+                style="@style/cr_Field"
+                android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+                android:fontFeatureSettings="tnum"
+                android:hint="@string/cr_h_lat"
+                android:imeOptions="actionNext"
+                android:inputType="numberDecimal|numberSigned" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/cr_Label"
+                android:text="@string/cr_f_lng" />
+
+            <EditText
+                android:id="@+id/cr_geo_lng"
+                style="@style/cr_Field"
+                android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+                android:fontFeatureSettings="tnum"
+                android:hint="@string/cr_h_lng"
+                android:imeOptions="actionDone"
+                android:inputType="numberDecimal|numberSigned" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        style="@style/cr_Hint"
+        android:layout_marginTop="10dp"
+        android:text="@string/cr_geo_hint" />
+</LinearLayout>

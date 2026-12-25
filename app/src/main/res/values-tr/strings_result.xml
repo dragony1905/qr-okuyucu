@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rs_source_scan">Kameradan</string>
+    <string name="rs_source_image">Resimden</string>
+    <string name="rs_source_create">Oluşturuldu</string>
+    <string name="rs_favorite">Favorilere ekle</string>
+    <string name="rs_unfavorite">Favorilerden çıkar</string>
+    <string name="rs_more">Diğer</string>
+    <string name="rs_scanned">Kod okundu</string>
+
+    <string name="rs_link_preview">Link önizlemesi</string>
+    <string name="rs_open_link">Linki aç</string>
+    <string name="rs_open_risky_title">Bu link açılsın mı?</string>
+    <string name="rs_open_anyway">Yine de aç</string>
+    <string name="rs_real_site">Gideceğin site: %s</string>
+    <string name="rs_links_title">Metindeki linkler</string>
+    <string name="rs_safe_https">Şifreli bağlantı (https). Yine de siteyi tanıdığından emin ol.</string>
+    <string name="rs_w_http">Şifresiz bağlantı (http). Orada yazdıklarını başkaları görebilir.</string>
+    <string name="rs_w_ip">Alan adı yerine çıplak bir IP adresi kullanıyor.</string>
+    <string name="rs_w_punycode">Adreste birbirine benzeyen harfler var; tanıdığın bir siteyi taklit ediyor olabilir.</string>
+    <string name="rs_w_subdomains">Çok uzun ve çok parçalı bir adres. Asıl site sondaki kısımdır: %s</string>
+    <string name="rs_w_userinfo">Adreste “@” var; bu, gerçek siteyi gizleyebilir. Asıl site: %s</string>
+    <string name="rs_w_shortener">Kısaltılmış link (%s): gerçek hedef ancak açılınca belli olur.</string>
+    <string name="rs_w_tld">Dolandırıcılıkta sık kullanılan bir alan adı uzantısı (.%s).</string>
+    <string name="rs_w_port">Adreste alışılmadık bir bağlantı noktası var (:%s).</string>
+    <string name="rs_w_download">Bu link bir dosya indirebilir (%s). Yalnızca güvendiğin kaynaklardan dosya kur.</string>
+
+    <string name="rs_copy">Kopyala</string>
+    <string name="rs_copy_link">Linki kopyala</string>
+    <string name="rs_share">Paylaş</string>
+    <string name="rs_share_link">Linki paylaş</string>
+    <string name="rs_show_qr">QR olarak göster</string>
+    <string name="rs_wifi_connect">Ağa bağlan</string>
+    <string name="rs_copy_password">Şifreyi kopyala</string>
+    <string name="rs_wifi_pw_copied">Şifre kopyalandı. Listeden “%s” ağını seçip yapıştır.</string>
+    <string name="rs_wifi_pick">Wi-Fi listesinden “%s” ağını seç.</string>
+    <string name="rs_add_contact">Kişilere ekle</string>
+    <string name="rs_call">Ara</string>
+    <string name="rs_send_email">E-posta yaz</string>
+    <string name="rs_send_sms">SMS gönder</string>
+    <string name="rs_open_messages">Mesajlarda aç</string>
+    <string name="rs_open_maps">Haritada aç</string>
+    <string name="rs_copy_coords">Koordinatları kopyala</string>
+    <string name="rs_add_calendar">Takvime ekle</string>
+    <string name="rs_search_web">Web\'de ara</string>
+
+    <string name="rs_fields_title">Ayrıntılar</string>
+    <string name="rs_copy_value">Değeri kopyala</string>
+    <string name="rs_show_password">Şifreyi göster</string>
+    <string name="rs_hide_password">Şifreyi gizle</string>
+    <string name="rs_yes">Evet</string>
+    <string name="rs_open_network">Açık (şifresiz)</string>
+
+    <string name="rs_code_title">Kod</string>
+    <string name="rs_code_desc">Kod resmi</string>
+    <string name="rs_save_gallery">Galeriye kaydet</string>
+    <string name="rs_saved">Galeriye kaydedildi</string>
+    <string name="rs_save_failed">Resim kaydedilemedi</string>
+    <string name="rs_need_permission">Depolama iznini ver ve tekrar dene</string>
+    <string name="rs_share_failed">Resim paylaşılamadı</string>
+    <string name="rs_code_failed">Bu içerik QR koduna dönüştürülemedi</string>
+    <string name="rs_tap_to_close">Kapatmak için dokun</string>
+
+    <string name="rs_rename">Yeniden adlandır</string>
+    <string name="rs_copy_raw">Ham metni kopyala</string>
+    <string name="rs_delete_title">Bu kayıt silinsin mi?</string>
+    <string name="rs_delete_message">Geçmişten kalıcı olarak silinir.</string>
+</resources>

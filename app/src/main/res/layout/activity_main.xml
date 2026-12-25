@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.qrokuyucu.ui.GlassBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Padded by the status bar inset in code -->
+        <FrameLayout
+            android:id="@+id/top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                style="@style/Qr.Toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                app:title="@string/app_name" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Floating glass pill navigation -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/nav_card"
+        style="@style/Qr.Card.Strong"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/nav_height"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="@dimen/nav_margin"
+        android:layout_marginEnd="@dimen/nav_margin"
+        android:layout_marginBottom="@dimen/nav_margin"
+        app:cardCornerRadius="@dimen/nav_radius">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/glass_sheen">
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottom_nav"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                app:elevation="0dp"
+                app:itemActiveIndicatorStyle="@style/Qr.NavIndicator"
+                app:itemIconTint="@color/nav_item"
+                app:itemRippleColor="?attr/glassPressed"
+                app:itemTextAppearanceActive="@style/Qr.NavLabel"
+                app:itemTextAppearanceInactive="@style/Qr.NavLabel"
+                app:itemTextColor="@color/nav_item"
+                app:labelVisibilityMode="labeled"
+                app:menu="@menu/bottom_nav" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

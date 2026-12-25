@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== App theme =====================
+         Default palette = violet glass. At runtime ThemeManager.apply() adds one
+         ThemeOverlay.Qr.Accent.* and, for the plain modes, ThemeOverlay.Qr.Surface.*.
+         Switchable colors are theme attributes (res/values/attrs.xml): use ?attr/... in XML. -->
+    <style name="Theme.Qr" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+        <item name="colorTertiary">@color/md_tertiary</item>
+        <item name="colorOnTertiary">@color/md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/md_on_tertiary_container</item>
+        <item name="colorError">@color/md_error</item>
+        <item name="colorOnError">@color/md_on_error</item>
+        <item name="colorErrorContainer">@color/md_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_on_error_container</item>
+        <item name="android:colorBackground">@color/md_background</item>
+        <item name="colorOnBackground">@color/md_on_background</item>
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+        <item name="colorOutline">@color/md_outline</item>
+        <item name="colorOutlineVariant">@color/md_outline_variant</item>
+        <item name="colorSurfaceInverse">@color/md_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/md_inverse_on_surface</item>
+        <item name="colorPrimaryInverse">@color/md_inverse_primary</item>
+
+        <!-- Switchable app colors (see attrs.xml) -->
+        <item name="glassFill">@color/glass_fill</item>
+        <item name="glassFillStrong">@color/glass_fill_strong</item>
+        <item name="glassStroke">@color/glass_stroke</item>
+        <item name="glassSheen">@color/glass_sheen</item>
+        <item name="glassTint">@color/glass_tint</item>
+        <item name="glassDialog">@color/glass_dialog</item>
+        <item name="glassPressed">@color/glass_pressed</item>
+        <item name="glassField">@color/glass_fill</item>
+        <item name="blob1">@color/blob_1</item>
+        <item name="blob2">@color/blob_2</item>
+        <item name="blob3">@color/blob_3</item>
+        <item name="blob4">@color/blob_4</item>
+        <item name="bgTop">@color/bg_top</item>
+        <item name="bgMid">@color/bg_mid</item>
+        <item name="bgBottom">@color/bg_bottom</item>
+        <item name="showGlassBlobs">true</item>
+        <item name="textMuted">@color/text_muted</item>
+        <item name="brandColor">@color/brand</item>
+        <item name="brandColor2">@color/brand_2</item>
+        <item name="brandColorLight">@color/brand_light</item>
+        <item name="onBrand">@color/on_brand</item>
+        <item name="statusPaid">@color/status_paid</item>
+        <item name="statusDue">@color/status_due</item>
+        <item name="statusOverdue">@color/status_overdue</item>
+        <item name="statusUpcoming">@color/status_upcoming</item>
+        <item name="chartTrack">@color/chart_track</item>
+        <item name="chartBarInactive">@color/chart_bar_inactive</item>
+        <item name="chartAccent">@color/accent</item>
+
+        <!-- Inter everywhere: plain TextViews via the theme, Material components via text appearances -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.Qr.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.Qr.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Qr.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Qr.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Qr.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Qr.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Qr.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Qr.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Qr.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Qr.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Qr.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Qr.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Qr.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Qr.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Qr.LabelSmall</item>
+
+        <!-- Liquid Glass: gradient window, fully transparent system bars (edge-to-edge) -->
+        <item name="android:windowBackground">@drawable/bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+
+        <item name="materialCardViewStyle">@style/Qr.Card</item>
+        <item name="shapeAppearanceCornerLarge">@style/Qr.Shape.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Qr.Shape.ExtraLarge</item>
+        <item name="materialAlertDialogTheme">@style/Qr.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/Qr.BottomSheet</item>
+        <item name="toolbarStyle">@style/Qr.Toolbar</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Qr.Accent.Violet" parent="">
+        <item name="colorPrimary">@color/acc_violet_primary</item>
+        <item name="colorOnPrimary">@color/acc_violet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/acc_violet_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/acc_violet_on_primary_container</item>
+        <item name="colorSecondary">@color/acc_violet_secondary</item>
+        <item name="colorSecondaryContainer">@color/acc_violet_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/acc_violet_on_primary_container</item>
+        <item name="brandColor">@color/acc_violet_brand</item>
+        <item name="brandColor2">@color/acc_violet_brand_2</item>
+        <item name="brandColorLight">@color/acc_violet_brand_light</item>
+        <item name="onBrand">@color/acc_violet_on_brand</item>
+        <item name="glassTint">@color/acc_violet_glass_tint</item>
+        <item name="chartBarInactive">@color/acc_violet_bar_inactive</item>
+        <item name="blob1">@color/acc_violet_blob_1</item>
+        <item name="blob2">@color/acc_violet_blob_2</item>
+        <item name="blob3">@color/acc_violet_blob_3</item>
+        <item name="blob4">@color/acc_violet_blob_4</item>
+        <item name="bgTop">@color/acc_violet_bg_top</item>
+        <item name="bgMid">@color/acc_violet_bg_mid</item>
+        <item name="bgBottom">@color/acc_violet_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Qr.Accent.Ocean" parent="">
+        <item name="colorPrimary">@color/acc_ocean_primary</item>
+        <item name="colorOnPrimary">@color/acc_ocean_on_primary</item>
+        <item name="colorPrimaryContainer">@color/acc_ocean_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/acc_ocean_on_primary_container</item>
+        <item name="colorSecondary">@color/acc_ocean_secondary</item>
+        <item name="colorSecondaryContainer">@color/acc_ocean_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/acc_ocean_on_primary_container</item>
+        <item name="brandColor">@color/acc_ocean_brand</item>
+        <item name="brandColor2">@color/acc_ocean_brand_2</item>
+        <item name="brandColorLight">@color/acc_ocean_brand_light</item>
+        <item name="onBrand">@color/acc_ocean_on_brand</item>
+        <item name="glassTint">@color/acc_ocean_glass_tint</item>
+        <item name="chartBarInactive">@color/acc_ocean_bar_inactive</item>
+        <item name="blob1">@color/acc_ocean_blob_1</item>
+        <item name="blob2">@color/acc_ocean_blob_2</item>
+        <item name="blob3">@color/acc_ocean_blob_3</item>
+        <item name="blob4">@color/acc_ocean_blob_4</item>
+        <item name="bgTop">@color/acc_ocean_bg_top</item>
+        <item name="bgMid">@color/acc_ocean_bg_mid</item>
+        <item name="bgBottom">@color/acc_ocean_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Qr.Accent.Mint" parent="">
+        <item name="colorPrimary">@color/acc_mint_primary</item>
+        <item name="colorOnPrimary">@color/acc_mint_on_primary</item>
+        <item name="colorPrimaryContainer">@color/acc_mint_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/acc_mint_on_primary_container</item>
+        <item name="colorSecondary">@color/acc_mint_secondary</item>
+        <item name="colorSecondaryContainer">@color/acc_mint_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/acc_mint_on_primary_container</item>
+        <item name="brandColor">@color/acc_mint_brand</item>
+        <item name="brandColor2">@color/acc_mint_brand_2</item>
+        <item name="brandColorLight">@color/acc_mint_brand_light</item>
+        <item name="onBrand">@color/acc_mint_on_brand</item>
+        <item name="glassTint">@color/acc_mint_glass_tint</item>
+        <item name="chartBarInactive">@color/acc_mint_bar_inactive</item>
+        <item name="blob1">@color/acc_mint_blob_1</item>
+        <item name="blob2">@color/acc_mint_blob_2</item>
+        <item name="blob3">@color/acc_mint_blob_3</item>
+        <item name="blob4">@color/acc_mint_blob_4</item>
+        <item name="bgTop">@color/acc_mint_bg_top</item>
+        <item name="bgMid">@color/acc_mint_bg_mid</item>
+        <item name="bgBottom">@color/acc_mint_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Qr.Accent.Sunset" parent="">
+        <item name="colorPrimary">@color/acc_sunset_primary</item>
+        <item name="colorOnPrimary">@color/acc_sunset_on_primary</item>
+        <item name="colorPrimaryContainer">@color/acc_sunset_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/acc_sunset_on_primary_container</item>
+        <item name="colorSecondary">@color/acc_sunset_secondary</item>
+        <item name="colorSecondaryContainer">@color/acc_sunset_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/acc_sunset_on_primary_container</item>
+        <item name="brandColor">@color/acc_sunset_brand</item>
+        <item name="brandColor2">@color/acc_sunset_brand_2</item>
+        <item name="brandColorLight">@color/acc_sunset_brand_light</item>
+        <item name="onBrand">@color/acc_sunset_on_brand</item>
+        <item name="glassTint">@color/acc_sunset_glass_tint</item>
+        <item name="chartBarInactive">@color/acc_sunset_bar_inactive</item>
+        <item name="chartAccent">@color/acc_sunset_chart_accent</item>
+        <item name="blob1">@color/acc_sunset_blob_1</item>
+        <item name="blob2">@color/acc_sunset_blob_2</item>
+        <item name="blob3">@color/acc_sunset_blob_3</item>
+        <item name="blob4">@color/acc_sunset_blob_4</item>
+        <item name="bgTop">@color/acc_sunset_bg_top</item>
+        <item name="bgMid">@color/acc_sunset_bg_mid</item>
+        <item name="bgBottom">@color/acc_sunset_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Qr.Accent.Rose" parent="">
+        <item name="colorPrimary">@color/acc_rose_primary</item>
+        <item name="colorOnPrimary">@color/acc_rose_on_primary</item>
+        <item name="colorPrimaryContainer">@color/acc_rose_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/acc_rose_on_primary_container</item>
+        <item name="colorSecondary">@color/acc_rose_secondary</item>
+        <item name="colorSecondaryContainer">@color/acc_rose_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/acc_rose_on_primary_container</item>
+        <item name="brandColor">@color/acc_rose_brand</item>
+        <item name="brandColor2">@color/acc_rose_brand_2</item>
+        <item name="brandColorLight">@color/acc_rose_brand_light</item>
+        <item name="onBrand">@color/acc_rose_on_brand</item>
+        <item name="glassTint">@color/acc_rose_glass_tint</item>
+        <item name="chartBarInactive">@color/acc_rose_bar_inactive</item>
+        <item name="blob1">@color/acc_rose_blob_1</item>
+        <item name="blob2">@color/acc_rose_blob_2</item>
+        <item name="blob3">@color/acc_rose_blob_3</item>
+        <item name="blob4">@color/acc_rose_blob_4</item>
+        <item name="bgTop">@color/acc_rose_bg_top</item>
+        <item name="bgMid">@color/acc_rose_bg_mid</item>
+        <item name="bgBottom">@color/acc_rose_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Qr.Accent.Graphite" parent="">
+        <item name="colorPrimary">@color/acc_graphite_primary</item>
+        <item name="colorOnPrimary">@color/acc_graphite_on_primary</item>
+        <item name="colorPrimaryContainer">@color/acc_graphite_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/acc_graphite_on_primary_container</item>
+        <item name="colorSecondary">@color/acc_graphite_secondary</item>
+        <item name="colorSecondaryContainer">@color/acc_graphite_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/acc_graphite_on_primary_container</item>
+        <item name="brandColor">@color/acc_graphite_brand</item>
+        <item name="brandColor2">@color/acc_graphite_brand_2</item>
+        <item name="brandColorLight">@color/acc_graphite_brand_light</item>
+        <item name="onBrand">@color/acc_graphite_on_brand</item>
+        <item name="glassTint">@color/acc_graphite_glass_tint</item>
+        <item name="chartBarInactive">@color/acc_graphite_bar_inactive</item>
+        <item name="blob1">@color/acc_graphite_blob_1</item>
+        <item name="blob2">@color/acc_graphite_blob_2</item>
+        <item name="blob3">@color/acc_graphite_blob_3</item>
+        <item name="blob4">@color/acc_graphite_blob_4</item>
+        <item name="bgTop">@color/acc_graphite_bg_top</item>
+        <item name="bgMid">@color/acc_graphite_bg_mid</item>
+        <item name="bgBottom">@color/acc_graphite_bg_bottom</item>
+    </style>
+
+    <!-- ===================== Surface overlays (plain modes) ===================== -->
+    <!-- Pure black: OLED black window, solid near-black cards with a hairline edge, no blobs -->
+    <style name="ThemeOverlay.Qr.Surface.Black" parent="">
+        <item name="android:windowBackground">@color/sb_window</item>
+        <item name="android:colorBackground">@color/sb_window</item>
+        <item name="colorOnBackground">@color/sb_on_surface</item>
+        <item name="colorSurface">@color/sb_surface</item>
+        <item name="colorOnSurface">@color/sb_on_surface</item>
+        <item name="colorSurfaceVariant">@color/sb_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/sb_on_surface_variant</item>
+        <item name="colorOutline">@color/sb_outline</item>
+        <item name="colorOutlineVariant">@color/sb_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/sb_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/sb_container_low</item>
+        <item name="colorSurfaceContainer">@color/sb_container</item>
+        <item name="colorSurfaceContainerHigh">@color/sb_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/sb_container_highest</item>
+        <item name="colorSurfaceInverse">@color/sb_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/sb_inverse_on_surface</item>
+        <item name="glassFill">@color/sb_card</item>
+        <item name="glassFillStrong">@color/sb_card_strong</item>
+        <item name="glassStroke">@color/sb_stroke</item>
+        <item name="glassSheen">@color/no_blob</item>
+        <item name="glassDialog">@color/sb_dialog</item>
+        <item name="glassPressed">@color/sb_pressed</item>
+        <item name="glassField">@color/sb_field</item>
+        <item name="textMuted">@color/sb_text_muted</item>
+        <item name="chartTrack">@color/sb_chart_track</item>
+        <item name="blob1">@color/no_blob</item>
+        <item name="blob2">@color/no_blob</item>
+        <item name="blob3">@color/no_blob</item>
+        <item name="blob4">@color/no_blob</item>
+        <item name="bgTop">@color/sb_window</item>
+        <item name="bgMid">@color/sb_window</item>
+        <item name="bgBottom">@color/sb_window</item>
+        <item name="showGlassBlobs">false</item>
+    </style>
+
+    <!-- Pure white: white window, solid light-gray cards with a hairline edge, no blobs -->
+    <style name="ThemeOverlay.Qr.Surface.White" parent="">
+        <item name="android:windowBackground">@color/sw_window</item>
+        <item name="android:colorBackground">@color/sw_window</item>
+        <item name="colorOnBackground">@color/sw_on_surface</item>
+        <item name="colorSurface">@color/sw_surface</item>
+        <item name="colorOnSurface">@color/sw_on_surface</item>
+        <item name="colorSurfaceVariant">@color/sw_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/sw_on_surface_variant</item>
+        <item name="colorOutline">@color/sw_outline</item>
+        <item name="colorOutlineVariant">@color/sw_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/sw_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/sw_container_low</item>
+        <item name="colorSurfaceContainer">@color/sw_container</item>
+        <item name="colorSurfaceContainerHigh">@color/sw_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/sw_container_highest</item>
+        <item name="colorSurfaceInverse">@color/sw_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/sw_inverse_on_surface</item>
+        <item name="glassFill">@color/sw_card</item>
+        <item name="glassFillStrong">@color/sw_card_strong</item>
+        <item name="glassStroke">@color/sw_stroke</item>
+        <item name="glassSheen">@color/no_blob</item>
+        <item name="glassDialog">@color/sw_dialog</item>
+        <item name="glassPressed">@color/sw_pressed</item>
+        <item name="glassField">@color/sw_field</item>
+        <item name="textMuted">@color/sw_text_muted</item>
+        <item name="chartTrack">@color/sw_chart_track</item>
+        <item name="blob1">@color/no_blob</item>
+        <item name="blob2">@color/no_blob</item>
+        <item name="blob3">@color/no_blob</item>
+        <item name="blob4">@color/no_blob</item>
+        <item name="bgTop">@color/sw_window</item>
+        <item name="bgMid">@color/sw_window</item>
+        <item name="bgBottom">@color/sw_window</item>
+        <item name="showGlassBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text appearances (Inter) ===================== -->
+    <style name="TextAppearance.Qr.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Qr.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Qr.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Qr.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Qr.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Qr.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- ===================== Shapes ===================== -->
+    <style name="Qr.Shape.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Qr.Shape.ExtraLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Qr.Shape.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Qr.Shape.Field" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <!-- ===================== Dialogs & sheets ===================== -->
+    <style name="Qr.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/Qr.Dialog.Surface</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Qr.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Qr.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Qr.DialogButton</item>
+    </style>
+
+    <style name="Qr.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+    </style>
+
+    <style name="Qr.Dialog.Surface" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">?attr/glassDialog</item>
+        <item name="shapeAppearance">@style/Qr.Shape.ExtraLarge</item>
+    </style>
+
+    <style name="Qr.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Qr.BottomSheet.Modal</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Qr.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">?attr/glassDialog</item>
+        <item name="shapeAppearance">@style/Qr.Shape.ExtraLarge</item>
+    </style>
+
+    <!-- ===================== Cards (frosted glass / solid on the plain modes) ===================== -->
+    <style name="Qr.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/glassFill</item>
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+    </style>
+
+    <style name="Qr.Card.Strong">
+        <item name="cardBackgroundColor">?attr/glassFillStrong</item>
+    </style>
+
+    <!-- ===================== Text fields ===================== -->
+    <style name="Qr.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">?attr/glassField</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/field_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/field_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/field_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/field_radius</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+        <item name="startIconTint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Qr.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">?attr/glassField</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/field_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/field_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/field_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/field_radius</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- ===================== Chips ===================== -->
+    <style name="Qr.Chip.Choice" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_glass_bg</item>
+        <item name="chipStrokeColor">@color/chip_glass_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="shapeAppearance">@style/Qr.Shape.Pill</item>
+        <item name="android:textAppearance">@style/TextAppearance.Qr.LabelLarge</item>
+        <item name="android:textColor">@color/chip_glass_text</item>
+        <item name="checkedIconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+    </style>
+
+    <!-- ===================== Buttons =====================
+         Inter SemiBold, sentence case, no letter spacing, pill corners, subtle ripple. -->
+    <style name="Qr.GlassButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/glassFillStrong</item>
+        <item name="strokeColor">?attr/glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+        <item name="shapeAppearance">@style/Qr.Shape.Pill</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Qr.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_button_bg</item>
+        <item name="android:textColor">?attr/onBrand</item>
+        <item name="iconTint">?attr/onBrand</item>
+        <item name="rippleColor">@color/ripple_on_brand</item>
+        <item name="cornerRadius">27dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- Quiet text button (e.g. "Cancel" under a primary button) -->
+    <style name="Qr.TextButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+        <item name="shapeAppearance">@style/Qr.Shape.Pill</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Small tinted pill, e.g. the "Pay" button in list rows -->
+    <style name="Qr.PillButton.Small" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/glassTint</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="shapeAppearance">@style/Qr.Shape.Pill</item>
+        <item name="android:minHeight">34dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Segment of a MaterialButtonToggleGroup (glass segmented control) -->
+    <style name="Qr.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/toggle_glass_bg</item>
+        <item name="strokeColor">?attr/glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/toggle_glass_text</item>
+        <item name="rippleColor">?attr/glassPressed</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ===================== Toolbar ===================== -->
+    <style name="Qr.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/Qr.ToolbarTitle</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="contentInsetStart">@dimen/screen_padding</item>
+    </style>
+
+    <style name="Qr.ToolbarTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- ===================== Bottom navigation ===================== -->
+    <style name="Qr.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/glassTint</item>
+    </style>
+
+    <style name="Qr.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ===================== Text ===================== -->
+    <style name="Qr.SectionTitle" parent="">
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">?attr/textMuted</item>
+        <item name="android:layout_marginTop">26dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+    </style>
+
+    <style name="Qr.Title" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Qr.HeadlineSmall</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Qr.CardTitle" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Qr.Subtitle" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/textMuted</item>
+    </style>
+
+    <style name="Qr.Body" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Qr.BigNumber" parent="">
+        <item name="android:textSize">@dimen/text_big_number</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:letterSpacing">-0.03</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>

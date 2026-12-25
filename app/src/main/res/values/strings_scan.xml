@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">Scan a code</string>
+    <string name="sc_message">Scan QR codes and barcodes with your camera, or read one from a photo in your gallery.</string>
+    <string name="sc_start">Scan with camera</string>
+    <string name="sc_gallery">Pick from gallery</string>
+    <string name="sc_hint">Point at a QR code or barcode</string>
+
+    <string name="sc_denied_title">Camera access needed</string>
+    <string name="sc_denied_message">To scan codes live, allow access to the camera. You can still read codes from photos in your gallery.</string>
+    <string name="sc_allow">Allow camera</string>
+    <string name="sc_settings_message">Camera access is turned off. Turn it on in the app settings to scan live. Picking a photo from the gallery still works.</string>
+    <string name="sc_open_settings">Open settings</string>
+
+    <string name="sc_no_camera_title">No camera found</string>
+    <string name="sc_no_camera_message">This device has no camera. Pick a photo from the gallery to read a code.</string>
+
+    <string name="sc_error_title">The camera did not start</string>
+    <string name="sc_error_message">Another app may be using the camera. Close it and try again.</string>
+    <string name="sc_retry">Try again</string>
+
+    <string name="sc_reading">Reading image…</string>
+    <string name="sc_torch_on">Turn on flashlight</string>
+    <string name="sc_torch_off">Turn off flashlight</string>
+    <string name="sc_flip">Switch camera</string>
+    <string name="sc_zoom_desc">Zoom %s</string>
+    <string name="sc_found">Code found</string>
+</resources>

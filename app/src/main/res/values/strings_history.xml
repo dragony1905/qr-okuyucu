@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- History tab (Agent D) -->
+<resources>
+    <string name="hs_search_hint">Search history</string>
+    <string name="hs_filter_all">All</string>
+    <string name="hs_filter_scanned">Scanned</string>
+    <string name="hs_filter_created">Created</string>
+    <string name="hs_filter_favorites">Favorites</string>
+
+    <string name="hs_clear">Clear</string>
+    <string name="hs_clear_title">Clear history</string>
+    <string name="hs_clear_keep_favs">Clear all but favorites</string>
+    <string name="hs_clear_all">Delete everything</string>
+    <string name="hs_clear_keep_confirm_title">Clear all but favorites?</string>
+    <string name="hs_clear_keep_confirm_msg">Starred items stay; everything else is deleted. This can\'t be undone.</string>
+    <string name="hs_clear_all_confirm_title">Delete all history?</string>
+    <string name="hs_clear_all_confirm_msg">Every item, favorites included, is deleted for good. This can\'t be undone.</string>
+    <string name="hs_clear_confirm">Clear</string>
+    <string name="hs_delete_all_confirm">Delete everything</string>
+
+    <string name="hs_today">Today</string>
+    <string name="hs_yesterday">Yesterday</string>
+
+    <string name="hs_open">Open</string>
+    <string name="hs_copy">Copy</string>
+    <string name="hs_share">Share</string>
+    <string name="hs_rename">Rename</string>
+    <string name="hs_delete">Delete</string>
+    <string name="hs_rename_hint">Name (leave empty to show the content)</string>
+
+    <string name="hs_deleted">Deleted</string>
+    <string name="hs_undo">Undo</string>
+
+    <string name="hs_empty_title">Nothing here yet</string>
+    <string name="hs_empty_text">Scan or create a code and it shows up here</string>
+    <string name="hs_empty_action">Start scanning</string>
+    <string name="hs_nomatch_title">No results</string>
+    <string name="hs_nomatch_text">Try searching with another word</string>
+    <string name="hs_nofav_title">No favorites yet</string>
+    <string name="hs_nofav_text">Tap the star on an item to keep it here</string>
+    <string name="hs_noscan_title">No scans yet</string>
+    <string name="hs_noscan_text">Scan a code with the camera or from a picture</string>
+    <string name="hs_nocreate_title">No codes created yet</string>
+    <string name="hs_nocreate_text">Make your own QR code in the Create tab</string>
+    <string name="hs_nocreate_action">Create a code</string>
+
+    <string name="hs_off_note">History is off, so new scans aren\'t saved.</string>
+    <string name="hs_off_link">Turn on</string>
+
+    <string name="hs_fav_add">Add to favorites</string>
+    <string name="hs_fav_remove">Remove from favorites</string>
+    <string name="hs_src_created">Created</string>
+    <string name="hs_src_image">From a picture</string>
+</resources>

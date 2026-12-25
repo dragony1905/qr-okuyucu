@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cr_form_barcode"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_format" />
+
+    <com.dragony.qrokuyucu.ui.GlassSegmentedControl
+        android:id="@+id/cr_bc_format"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="6dp" />
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_code" />
+
+    <EditText
+        android:id="@+id/cr_bc_code"
+        style="@style/cr_Field"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+        android:fontFeatureSettings="tnum"
+        android:hint="@string/cr_h_code128"
+        android:imeOptions="actionDone"
+        android:inputType="text|textNoSuggestions" />
+
+    <TextView
+        android:id="@+id/cr_bc_hint"
+        style="@style/cr_Hint"
+        android:text="@string/cr_code128_hint" />
+</LinearLayout>

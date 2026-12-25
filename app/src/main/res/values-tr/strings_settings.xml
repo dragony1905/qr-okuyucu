@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="s_title">Ayarlar</string>
+    <string name="s_section_appearance">Görünüm</string>
+    <string name="s_section_general">Genel</string>
+    <string name="s_accent">Renk</string>
+    <string name="s_theme_note">Düz siyah keskin görünür ve OLED ekranlarda pil tasarrufu sağlar. Düz beyaz her şeyi temiz ve aydınlık tutar.</string>
+    <string name="s_lang_system">Sistem</string>
+    <string name="s_download_sub">En yeni APK, doğrudan GitHub\'dan</string>
+    <string name="s_switch_on">Açık</string>
+    <string name="s_switch_off">Kapalı</string>
+
+    <!-- Genel -->
+    <string name="st_haptics">Titreşim</string>
+    <string name="st_haptics_sub">Kod okununca ve dokununca hafif titreşim</string>
+    <string name="st_beep">Bip sesi</string>
+    <string name="st_beep_sub">Kod okununca kısa bir bip</string>
+    <string name="st_language_note">“Sistem” telefonunun dilini kullanır.</string>
+
+    <!-- Tarama -->
+    <string name="st_section_scan">Tarama</string>
+    <string name="st_auto_camera">Kamera kendiliğinden açılsın</string>
+    <string name="st_auto_camera_sub">İzin verildiyse Tara sekmesinde</string>
+    <string name="st_auto_copy">Otomatik kopyala</string>
+    <string name="st_auto_copy_sub">Okunan içerik panoya kopyalanır</string>
+    <string name="st_link_warnings">Link güvenlik uyarıları</string>
+    <string name="st_link_warnings_sub">Linki açmadan önce güvenlik ipuçlarını göster</string>
+    <string name="st_camera_permission">Kamera izni</string>
+    <string name="st_camera_permission_sub">Uygulamanın sistem ayarlarından değiştir</string>
+    <string name="st_permission_granted">İzin verildi</string>
+    <string name="st_permission_denied">Verilmedi</string>
+    <string name="st_scan_note">Linkler hiçbir zaman kendiliğinden açılmaz: önce sonucu görürsün. Kamera izni olmadan da fotoğraflardan kod okuyabilirsin.</string>
+
+    <!-- Geçmiş -->
+    <string name="st_section_history">Geçmiş</string>
+    <string name="st_save_history">Geçmişi kaydet</string>
+    <string name="st_save_history_sub">Okunan ve oluşturulan kodlar</string>
+    <string name="st_export_csv">Geçmişi dışa aktar (CSV)</string>
+    <string name="st_export_chooser">Geçmişi paylaş</string>
+    <string name="st_export_failed">Geçmiş dışa aktarılamadı</string>
+    <string name="st_clear_history">Geçmişi temizle</string>
+    <plurals name="st_history_count">
+        <item quantity="one">%d kayıt</item>
+        <item quantity="other">%d kayıt</item>
+    </plurals>
+    <string name="st_history_empty">Kayıt yok</string>
+    <string name="st_history_empty_toast">Geçmiş boş</string>
+    <string name="st_clear_sub_fav">%1$s · %2$d yıldızlı</string>
+    <string name="st_clear_title">Geçmişi temizle</string>
+    <string name="st_clear_keep_fav">Yıldızlılar kalsın, gerisini sil</string>
+    <string name="st_clear_everything">Hepsini sil, yıldızlılar dahil</string>
+    <string name="st_clear_confirm_title">Geçmiş temizlensin mi?</string>
+    <string name="st_clear_confirm_keep">Yıldızlı kayıtlar kalır, diğerleri silinir. Bu geri alınamaz.</string>
+    <string name="st_clear_confirm_all">Yıldızlılar dahil tüm kayıtlar silinir. Bu geri alınamaz.</string>
+    <string name="st_cleared">Geçmiş temizlendi</string>
+    <string name="st_history_note">Geçmiş yalnızca bu telefonda saklanır. Kaydetme kapalıyken yeni kodlar kaydedilmez; eski kayıtlar silinmez.</string>
+
+    <!-- Hakkında -->
+    <string name="st_privacy">Hesap yok, reklam yok, internet izni yok. Kodlar telefonda okunur ve oluşturulur; kamera yalnızca tarama sırasında kullanılır.</string>
+</resources>

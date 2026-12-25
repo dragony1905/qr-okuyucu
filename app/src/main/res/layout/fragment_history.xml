@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- History tab: search, filter, day-grouped glass list, empty states and an undo pill. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hs_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/hs_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Shown when Settings.saveHistory is off -->
+        <LinearLayout
+            android:id="@+id/hs_off_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:layout_marginBottom="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="6dp"
+            android:paddingBottom="6dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/hs_off_icon"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_warning" />
+
+            <TextView
+                android:id="@+id/hs_off_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter"
+                android:text="@string/hs_off_note"
+                android:textColor="?attr/textMuted"
+                android:textSize="13.5sp" />
+
+            <TextView
+                android:id="@+id/hs_off_link"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_unit_pill"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter_semibold"
+                android:minHeight="34dp"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="@string/hs_off_link"
+                android:textColor="?attr/brandColor"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <EditText
+                    android:id="@+id/hs_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:drawableStart="@drawable/ic_search"
+                    android:drawablePadding="10dp"
+                    android:drawableTint="?attr/textMuted"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter"
+                    android:hint="@string/hs_search_hint"
+                    android:imeOptions="actionSearch"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="44dp"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textColorHint="?attr/textMuted"
+                    android:textCursorDrawable="@null"
+                    android:textSize="16sp" />
+
+                <ImageView
+                    android:id="@+id/hs_search_clear"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/app_clear"
+                    android:padding="13dp"
+                    android:src="@drawable/ic_tx_clear"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/hs_clear"
+                style="@style/cv_SmallPill"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:drawablePadding="6dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="14dp"
+                android:text="@string/hs_clear" />
+        </LinearLayout>
+
+        <com.dragony.qrokuyucu.ui.GlassSegmentedControl
+            android:id="@+id/hs_filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:layout_marginBottom="2dp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/hs_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:overScrollMode="ifContentScrolls"
+                android:paddingStart="@dimen/screen_padding"
+                android:paddingTop="4dp"
+                android:paddingEnd="@dimen/screen_padding"
+                android:paddingBottom="@dimen/nav_clearance"
+                android:scrollbars="none" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/hs_empty"
+                style="@style/Qr.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top"
+                android:layout_marginStart="@dimen/screen_padding"
+                android:layout_marginTop="22dp"
+                android:layout_marginEnd="@dimen/screen_padding"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:id="@+id/hs_empty_box"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingStart="24dp"
+                    android:paddingTop="32dp"
+                    android:paddingEnd="24dp"
+                    android:paddingBottom="28dp">
+
+                    <ImageView
+                        android:id="@+id/hs_empty_icon"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:alpha="0.32"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_nav_history" />
+
+                    <TextView
+                        android:id="@+id/hs_empty_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center"
+                        android:text="@string/hs_empty_title"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="19sp" />
+
+                    <TextView
+                        android:id="@+id/hs_empty_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:fontFamily="@font/inter"
+                        android:gravity="center"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/hs_empty_text"
+                        android:textColor="?attr/textMuted"
+                        android:textSize="14.5sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Undo pill shown for a few seconds after a delete, above the floating nav pill -->
+    <LinearLayout
+        android:id="@+id/hs_undo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginStart="@dimen/screen_padding"
+        android:layout_marginEnd="@dimen/screen_padding"
+        android:layout_marginBottom="100dp"
+        android:gravity="center_vertical"
+        android:minHeight="48dp"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="6dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/hs_undo_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_medium"
+            android:maxLines="1"
+            android:text="@string/hs_deleted"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/hs_undo_action"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:layout_marginStart="14dp"
+            android:background="@drawable/bg_unit_pill"
+            android:clickable="true"
+            android:drawablePadding="6dp"
+            android:focusable="true"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingStart="12dp"
+            android:paddingEnd="14dp"
+            android:text="@string/hs_undo"
+            android:textColor="?attr/brandColor"
+            android:textSize="15sp" />
+    </LinearLayout>
+</FrameLayout>

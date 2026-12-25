@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Field labels -->
+    <string name="cr_f_text">Text</string>
+    <string name="cr_f_url">Web address</string>
+    <string name="cr_f_ssid">Network name (SSID)</string>
+    <string name="cr_f_password">Password</string>
+    <string name="cr_f_security">Security</string>
+    <string name="cr_f_hidden">Hidden network</string>
+    <string name="cr_f_hidden_sub">Turn on if the network doesn\'t show up in Wi-Fi lists</string>
+    <string name="cr_f_name">Full name</string>
+    <string name="cr_f_phone">Phone</string>
+    <string name="cr_f_email">Email</string>
+    <string name="cr_f_org">Company</string>
+    <string name="cr_f_job">Job title</string>
+    <string name="cr_f_address">Address</string>
+    <string name="cr_f_website">Website</string>
+    <string name="cr_f_note">Note</string>
+    <string name="cr_f_number">Phone number</string>
+    <string name="cr_f_to">Email address</string>
+    <string name="cr_f_subject">Subject</string>
+    <string name="cr_f_message">Message</string>
+    <string name="cr_f_lat">Latitude</string>
+    <string name="cr_f_lng">Longitude</string>
+    <string name="cr_f_format">Format</string>
+    <string name="cr_f_code">Content</string>
+
+    <!-- Hints -->
+    <string name="cr_h_text">Type anything…</string>
+    <string name="cr_h_url">https://example.com</string>
+    <string name="cr_h_ssid">Home_WiFi</string>
+    <string name="cr_h_password">Network password</string>
+    <string name="cr_h_name">Alex Morgan</string>
+    <string name="cr_h_phone">+1 555 123 4567</string>
+    <string name="cr_h_email">name@example.com</string>
+    <string name="cr_h_org">Company name</string>
+    <string name="cr_h_job">e.g. Designer</string>
+    <string name="cr_h_address">Street, city, country</string>
+    <string name="cr_h_note">Anything else to add</string>
+    <string name="cr_h_subject">What is it about?</string>
+    <string name="cr_h_message">Write your message…</string>
+    <string name="cr_h_lat">41.0082</string>
+    <string name="cr_h_lng">28.9784</string>
+    <string name="cr_h_code128">ABC-12345</string>
+    <string name="cr_h_ean">12 or 13 digits</string>
+
+    <!-- Helper texts -->
+    <string name="cr_url_hint">If you leave out https://, it is added for you.</string>
+    <string name="cr_geo_hint">Tip: in a maps app, long-press a place to copy its coordinates. Paste a pair like “41.0082, 28.9784” into either field and both are filled in.</string>
+    <string name="cr_code128_hint">Letters, digits and symbols without accents can be used (no ç, ğ, ş, é…).</string>
+    <string name="cr_ean_hint">Type 12 digits and the check digit is added for you, or enter all 13.</string>
+    <string name="cr_counter">%1$d / %2$d</string>
+    <string name="cr_ean_check_added">check digit %1$s added</string>
+
+    <!-- Wi-Fi security -->
+    <string name="cr_sec_wpa">WPA/WPA2/3</string>
+    <string name="cr_sec_wep">WEP</string>
+    <string name="cr_sec_none">None</string>
+
+    <!-- Form controls -->
+    <string name="cr_clear">Clear</string>
+    <string name="cr_more_fields">More fields</string>
+    <string name="cr_fewer_fields">Fewer fields</string>
+    <string name="cr_cd_show_password">Show password</string>
+    <string name="cr_cd_hide_password">Hide password</string>
+
+    <!-- Preview & options -->
+    <string name="cr_empty">Your code appears here as you type</string>
+    <string name="cr_cd_preview">Generated code</string>
+    <string name="cr_ecc_title">Error correction</string>
+    <string name="cr_ecc_hint">Higher levels still scan when part of the code is scratched or covered, but the code gets denser.</string>
+    <string name="cr_color_title">Code color</string>
+    <string name="cr_color_black">Black</string>
+    <string name="cr_color_navy">Navy</string>
+    <string name="cr_color_purple">Purple</string>
+    <string name="cr_color_green">Green</string>
+    <string name="cr_color_red">Red</string>
+    <string name="cr_color_theme">Theme color</string>
+
+    <!-- Actions -->
+    <string name="cr_share">Share</string>
+    <string name="cr_save">Save to gallery</string>
+    <string name="cr_add_history">Save to history</string>
+    <string name="cr_saved_gallery">Saved to gallery</string>
+    <string name="cr_save_failed">Couldn\'t save the image</string>
+    <string name="cr_save_permission">Allow storage access, then tap Save again</string>
+    <string name="cr_history_added">Saved to history</string>
+    <string name="cr_history_off">History is turned off in Settings</string>
+
+    <!-- Validation -->
+    <string name="cr_err_required">%1$s is required</string>
+    <string name="cr_err_email">That doesn\'t look like an email address</string>
+    <string name="cr_err_url">That doesn\'t look like a web address</string>
+    <string name="cr_err_phone">That doesn\'t look like a phone number</string>
+    <string name="cr_err_number">%1$s must be a number</string>
+    <string name="cr_err_lat">Latitude must be between -90 and 90</string>
+    <string name="cr_err_lng">Longitude must be between -180 and 180</string>
+    <string name="cr_err_wpa">A WPA password needs at least 8 characters</string>
+    <string name="cr_err_contact">Fill in at least a name, phone or email</string>
+    <string name="cr_err_ean_len">EAN-13 needs 12 or 13 digits</string>
+    <string name="cr_err_ean_digits">EAN-13 can only contain digits</string>
+    <string name="cr_err_ean_check">The check digit is wrong: the last digit should be %1$s</string>
+    <string name="cr_err_code128">Code 128 can\'t contain “%1$s”</string>
+    <string name="cr_err_code128_long">Code 128 can hold up to 80 characters</string>
+    <string name="cr_err_too_long">Too much content for one code. Shorten it or pick a lower error correction level.</string>
+    <string name="cr_err_generic">This content can\'t be turned into a code</string>
+</resources>

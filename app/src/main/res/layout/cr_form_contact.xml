@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cr_form_contact"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_name" />
+
+    <EditText
+        android:id="@+id/cr_ct_name"
+        style="@style/cr_Field"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+        android:hint="@string/cr_h_name"
+        android:imeOptions="actionNext"
+        android:inputType="textPersonName|textCapWords" />
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_phone" />
+
+    <EditText
+        android:id="@+id/cr_ct_phone"
+        style="@style/cr_Field"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+        android:hint="@string/cr_h_phone"
+        android:imeOptions="actionNext"
+        android:inputType="phone" />
+
+    <TextView
+        style="@style/cr_Label"
+        android:text="@string/cr_f_email" />
+
+    <EditText
+        android:id="@+id/cr_ct_email"
+        style="@style/cr_Field"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+        android:hint="@string/cr_h_email"
+        android:imeOptions="actionNext"
+        android:inputType="textEmailAddress" />
+
+    <LinearLayout
+        android:id="@+id/cr_ct_extra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/cr_Label"
+            android:text="@string/cr_f_org" />
+
+        <EditText
+            android:id="@+id/cr_ct_org"
+            style="@style/cr_Field"
+            android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+            android:hint="@string/cr_h_org"
+            android:imeOptions="actionNext"
+            android:inputType="text|textCapWords" />
+
+        <TextView
+            style="@style/cr_Label"
+            android:text="@string/cr_f_job" />
+
+        <EditText
+            android:id="@+id/cr_ct_job"
+            style="@style/cr_Field"
+            android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+            android:hint="@string/cr_h_job"
+            android:imeOptions="actionNext"
+            android:inputType="text|textCapSentences" />
+
+        <TextView
+            style="@style/cr_Label"
+            android:text="@string/cr_f_address" />
+
+        <EditText
+            android:id="@+id/cr_ct_address"
+            style="@style/cr_Field"
+            android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+            android:hint="@string/cr_h_address"
+            android:imeOptions="actionNext"
+            android:inputType="textPostalAddress|textCapWords" />
+
+        <TextView
+            style="@style/cr_Label"
+            android:text="@string/cr_f_website" />
+
+        <EditText
+            android:id="@+id/cr_ct_url"
+            style="@style/cr_Field"
+            android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+            android:hint="@string/cr_h_url"
+            android:imeOptions="actionNext"
+            android:inputType="textUri" />
+
+        <TextView
+            style="@style/cr_Label"
+            android:text="@string/cr_f_note" />
+
+        <EditText
+            android:id="@+id/cr_ct_note"
+            style="@style/cr_FieldMulti"
+            android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/inter"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/textMuted"
+            android:hint="@string/cr_h_note"
+            android:imeOptions="actionDone"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="500"
+            android:maxLines="6" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/cr_ct_more"
+        style="@style/cv_UnitPill"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/cr_more_fields" />
+</LinearLayout>

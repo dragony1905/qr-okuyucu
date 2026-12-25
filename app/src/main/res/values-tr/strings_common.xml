@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="b_back">Geri</string>
+    <string name="b_cancel">Vazgeç</string>
+    <string name="b_delete">Sil</string>
+    <string name="b_save">Kaydet</string>
+    <string name="b_no_app">Bunu açacak bir uygulama bulunamadı</string>
+    <string name="b_settings_title">Ayarlar</string>
+    <string name="b_set_language">Dil</string>
+    <string name="b_lang_system">Telefonun dili</string>
+    <string name="b_lang_tr">Türkçe</string>
+    <string name="b_lang_en">English</string>
+    <string name="b_set_about">Hakkında</string>
+    <string name="b_version">Sürüm %s</string>
+    <string name="b_download">En son sürümü indir</string>
+    <string name="b_github">GitHub\'da kaynak kodu</string>
+</resources>
